@@ -24,3 +24,4 @@ format:
     theme: flatly
     toc: false
     css: styles.css
+    html-math-method: plain
