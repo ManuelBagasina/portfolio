@@ -4,194 +4,194 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Below are selected projects. For more, see my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Market Analysis\n\n\n\nEDA\n\nAirbnb\n\n\n\nExploring price, availability, and room type in Airbnb listings in New York.\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Time-series & ML\n\n\n\nML\n\nTime-Series\n\nPython\n\nWebscraping\n\nAPIs\n\n\n\nForecasting time-series trends with classical models and deep learning.\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: EDA & Modeling\n\n\n\nEDA\n\nML\n\nHealth\n\n\n\nExploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Driver Performance Analysis\n\n\n\nEDA\n\nSports\n\n\n\nExplored Formula 1 results to compare driver and circuit performance.\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey ETL + MySQL + Analysis\n\n\n\nETL\n\nPython\n\nSQL\n\n\n\nCleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.\n\n\n\n\n\nNo matching items"
+    "text": "Below are selected projects. For more, see my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Market Analysis\n\n\n\nEDA\n\n\nAirbnb\n\n\n\nExploring price, availability, and room type in Airbnb listings in New York.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Can News and Reddit Predict Stocks?\n\n\n\nML\n\n\nTime-Series\n\n\nPython\n\n\nWebscraping\n\n\nAPIs\n\n\n\nGroup project forecasting stock price changes with machine learning and deep learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: EDA & Modeling\n\n\n\nEDA\n\n\nML\n\n\nHealth\n\n\n\nExploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.\n\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Predicting Podium Finishes\n\n\n\nEDA\n\n\nML\n\n\nSports\n\n\n\nUsed Formula 1 history to see what gets a driver on the podium.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey ETL + MySQL + Analysis\n\n\n\nETL\n\n\nPython\n\n\nSQL\n\n\n\nCleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/f1.html",
     "href": "projects/f1.html",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "",
-    "text": "Sought patterns in race results to understand which drivers excel on specific circuits."
+    "text": "Can we predict which drivers finish on the podium (top 3)?"
   },
   {
     "objectID": "projects/f1.html#problem",
     "href": "projects/f1.html#problem",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "",
-    "text": "Sought patterns in race results to understand which drivers excel on specific circuits."
+    "text": "Can we predict which drivers finish on the podium (top 3)?"
   },
   {
     "objectID": "projects/f1.html#data",
     "href": "projects/f1.html#data",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Data",
-    "text": "Data\nPulled historical results and lap times from the Ergast API."
+    "text": "Data\nRace, driver and team results from 1950 to 2024, from the Formula 1 World Championship dataset on Kaggle."
   },
   {
     "objectID": "projects/f1.html#approach",
     "href": "projects/f1.html#approach",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Approach",
-    "text": "Approach\n\nAggregated results by driver and track\nVisualized finishing positions and lap pace\nBuilt a simple model to rank drivers by circuit type"
+    "text": "Approach\n\nMerged race, driver and team results\nExplored podiums by driver, team and starting position\nCompared logistic regression, KNN and random forest"
   },
   {
     "objectID": "projects/f1.html#results",
     "href": "projects/f1.html#results",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Results",
-    "text": "Results\nRevealed that certain midfield drivers consistently outperform on street circuits."
+    "text": "Results\nStarting position was the strongest predictor. KNN and random forest were right about 88% of the time, but always guessing “no podium” also gets about 88%. Random forest caught about a third of the actual podiums, so there is room to improve."
   },
   {
     "objectID": "projects/f1.html#visuals",
     "href": "projects/f1.html#visuals",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Visuals",
     "text": "Visuals"
   },
   {
     "objectID": "projects/f1.html#top-10-drivers-by-podium-finishes",
     "href": "projects/f1.html#top-10-drivers-by-podium-finishes",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Top 10 Drivers by Podium Finishes",
     "text": "Top 10 Drivers by Podium Finishes\n\n\n\nBar chart of F1 drivers with the most podiums. Lewis Hamilton leads by a wide margin, followed by Michael Schumacher and Sebastian Vettel."
   },
   {
     "objectID": "projects/f1.html#feature-importance-random-forest",
     "href": "projects/f1.html#feature-importance-random-forest",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Feature Importance (Random Forest)",
     "text": "Feature Importance (Random Forest)\n\n\n\nPermutation importance for predicting race outcomes. Starting grid position dominates as the key predictor, ahead of fastest lap speed and round number."
   },
   {
     "objectID": "projects/f1.html#correlation-heatmap-of-key-features",
     "href": "projects/f1.html#correlation-heatmap-of-key-features",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Correlation Heatmap of Key Features",
     "text": "Correlation Heatmap of Key Features\n\n\n\nHeatmap of relationships among grid, finishing position, laps, points, and podium_finish. Strong positive correlation between points and podiums is evident."
   },
   {
     "objectID": "projects/f1.html#top-10-constructors-by-podium-finishes",
     "href": "projects/f1.html#top-10-constructors-by-podium-finishes",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Top 10 Constructors by Podium Finishes",
     "text": "Top 10 Constructors by Podium Finishes\n\n\n\nFerrari leads all constructors in podiums, followed by McLaren and Williams—highlighting historical dominance."
   },
   {
     "objectID": "projects/f1.html#performance-of-top-5-drivers-over-time",
     "href": "projects/f1.html#performance-of-top-5-drivers-over-time",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Performance of Top 5 Drivers Over Time",
     "text": "Performance of Top 5 Drivers Over Time\n\n\n\nTrends in points for Hamilton, Vettel, Verstappen, Alonso, and Räikkönen; shows eras of dominance and Verstappen’s rise."
   },
   {
     "objectID": "projects/f1.html#repo-live",
     "href": "projects/f1.html#repo-live",
-    "title": "F1: Driver Performance Analysis",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Repo / Live",
     "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/F1"
   },
   {
     "objectID": "projects/capstone.html",
     "href": "projects/capstone.html",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "",
-    "text": "Built a forecasting pipeline to predict future metrics for a stock price changes."
+    "text": "Can news, Reddit posts and economic data help predict how a stock’s price will change? This was a group capstone at Arizona State University."
   },
   {
     "objectID": "projects/capstone.html#problem",
     "href": "projects/capstone.html#problem",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "",
-    "text": "Built a forecasting pipeline to predict future metrics for a stock price changes."
+    "text": "Can news, Reddit posts and economic data help predict how a stock’s price will change? This was a group capstone at Arizona State University."
   },
   {
     "objectID": "projects/capstone.html#data",
     "href": "projects/capstone.html#data",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Data",
-    "text": "Data\nCombined multiple data sources from macroeconomic, microeconomic, historical stock price, and sentiment data. Webscraping and APIs were used to gather these"
+    "text": "Data\nCombined stock prices, company financials, economic data, and news and Reddit sentiment. We used web scraping and APIs to gather these."
   },
   {
     "objectID": "projects/capstone.html#approach",
     "href": "projects/capstone.html#approach",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Approach",
-    "text": "Approach\n\nCleaned and merged time-series\nExplored patterns and seasonality\nTrained RandomForest, TFT, and LSTM models"
+    "text": "Approach\n\nCleaned and merged time-series\nExplored patterns and seasonality\nTrained Random Forest, LightGBM, XGBoost, LSTM, and TFT models"
   },
   {
     "objectID": "projects/capstone.html#results",
     "href": "projects/capstone.html#results",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Results",
-    "text": "Results\nThe RandomForest model was the most accurate but not accurate enough when it comes to yearly predictions"
+    "text": "Results\nNone of the models predicted price changes well. The tree models (Random Forest, LightGBM and XGBoost) looked best at first, but it turned out they could see the answers for other time frames. In a quick recheck of Random Forest without them, it did worse than guessing “no change”. The biggest lesson was to check for data leakage before trusting a good score.\nThe tree model charts below are from before that recheck."
   },
   {
     "objectID": "projects/capstone.html#top-correlations-by-horizon",
     "href": "projects/capstone.html#top-correlations-by-horizon",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Top Correlations by Horizon",
     "text": "Top Correlations by Horizon\n\n\n\nTop 10 features correlated with returns at 1‑day/1‑week/1‑month/1‑year. Short‑term is sentiment‑heavy (news/Reddit, PPI), while longer horizons shift to macro fundamentals (housing starts, retail sales, PCE, GDP)."
   },
   {
     "objectID": "projects/capstone.html#day-ma-price-vs-positive-news-sentiment",
     "href": "projects/capstone.html#day-ma-price-vs-positive-news-sentiment",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "30‑Day MA: Price vs Positive News Sentiment",
     "text": "30‑Day MA: Price vs Positive News Sentiment\n\n\n\nMSFT closing price plotted against positive‑news sentiment . Broad co‑movement shows optimism tends to align with price uptrends."
   },
   {
     "objectID": "projects/capstone.html#high-positive-sentiment-events-on-price",
     "href": "projects/capstone.html#high-positive-sentiment-events-on-price",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "High Positive Sentiment Events on Price",
     "text": "High Positive Sentiment Events on Price\n\n\n\nRed markers flag dates with unusually high positive sentiment overlaid on price."
   },
   {
     "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-random-forest",
     "href": "projects/capstone.html#day-ahead-actual-vs-predicted-random-forest",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Day Ahead: Actual vs Predicted (Random Forest)",
     "text": "1‑Day Ahead: Actual vs Predicted (Random Forest)\n\n\n\nRF predictions (orange) versus actual 1‑day returns. Captures direction reasonably but smooths away extreme spikes."
   },
   {
     "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-lightgbm",
     "href": "projects/capstone.html#day-ahead-actual-vs-predicted-lightgbm",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Day Ahead: Actual vs Predicted (LightGBM)",
     "text": "1‑Day Ahead: Actual vs Predicted (LightGBM)\n\n\n\nLGBM 1‑day forecasts. Smoother than actuals; tracks trend changes with modest lag and underestimates large moves."
   },
   {
     "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-xgboost",
     "href": "projects/capstone.html#day-ahead-actual-vs-predicted-xgboost",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Day Ahead: Actual vs Predicted (XGBoost)",
     "text": "1‑Day Ahead: Actual vs Predicted (XGBoost)\n\n\n\nXGB 1‑day forecasts. Similar bias toward conservative magnitudes, with stable tracking of mean‑reverting behavior."
   },
   {
     "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-random-forest",
     "href": "projects/capstone.html#week-ahead-actual-vs-predicted-random-forest",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Week Ahead: Actual vs Predicted (Random Forest)",
     "text": "1‑Week Ahead: Actual vs Predicted (Random Forest)\n\n\n\nRF 1‑week horizon. Directional fit remains, but volatility amplification at this horizon widens miss on extremes."
   },
   {
     "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-lightgbm",
     "href": "projects/capstone.html#week-ahead-actual-vs-predicted-lightgbm",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Week Ahead: Actual vs Predicted (LightGBM)",
     "text": "1‑Week Ahead: Actual vs Predicted (LightGBM)\n\n\n\nLGBM 1‑week forecasts. Predictions stay close to zero and change slowly, good at trend, weak on amplitude."
   },
   {
     "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-xgboost",
     "href": "projects/capstone.html#week-ahead-actual-vs-predicted-xgboost",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "1‑Week Ahead: Actual vs Predicted (XGBoost)",
     "text": "1‑Week Ahead: Actual vs Predicted (XGBoost)\n\n\n\nXGB 1‑week horizon. Best smoothness among the three but still underestimates sharp drops/spikes typical of weekly returns."
   },
   {
     "objectID": "projects/capstone.html#repo-live",
     "href": "projects/capstone.html#repo-live",
-    "title": "Capstone: Time-series & ML",
+    "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Repo / Live",
     "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DATCapstone"
   },
@@ -200,7 +200,7 @@
     "href": "notes.html",
     "title": "Notes",
     "section": "",
-    "text": "Short write-ups and experiments.\n\n\n\n\n\n\n\n\n\nQuarto + GitHub Pages in 5 minutes\n\n\nMy exact steps to set up this site with gh-pages.\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\n\nSurvey Cleaning Tips\n\n\nPractical patterns I used on SolarSPELL survey data.\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\nNo matching items"
+    "text": "Short write-ups and experiments.\n\n\n\n\n\n\n\n\n\n\nQuarto + GitHub Pages in 5 minutes\n\n\n\n\n\nMy exact steps to set up this site with gh-pages.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\n\n\nSurvey Cleaning Tips\n\n\n\n\n\nPractical patterns I used on SolarSPELL survey data.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "notes/quarto-pages.html",
@@ -214,14 +214,21 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nI enjoy many hobbies like: Learning about history, Boxing, hiking, weighlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
+    "text": "Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Hi, I’m Manuelito",
     "section": "",
-    "text": "I turn messy data into clear answers — with Python, SQL, and Tableau.\nExplore Projects »\nData Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nI enjoy many hobbies like: Learning about history, Boxing, hiking, weighlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
+    "text": "I turn messy data into clear answers — with Python, SQL, and Tableau.\nExplore Projects »\nData Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running."
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Hi, I’m Manuelito",
+    "section": "Projects",
+    "text": "Projects"
   },
   {
     "objectID": "notes/survey-cleaning.html",
@@ -298,14 +305,14 @@
     "href": "projects/diabetes.html#approach",
     "title": "Diabetes: EDA & Modeling",
     "section": "Approach",
-    "text": "Approach\n\nCleaned outliers and imputed missing values\nVisualized relationships among clinical variables\nTrained logistic regression and random forest classifiers"
+    "text": "Approach\n\nCleaned outliers and imputed missing values\nVisualized relationships among clinical variables\nTrained a logistic regression and a neural network"
   },
   {
     "objectID": "projects/diabetes.html#results",
     "href": "projects/diabetes.html#results",
     "title": "Diabetes: EDA & Modeling",
     "section": "Results",
-    "text": "Results\nThe tuned random forest reached 82% accuracy and highlighted BMI and glucose as key features."
+    "text": "Results\nLogistic regression did best, with 77% accuracy against 68% for the neural network. It still missed about a third of the people with diabetes, so it is not ready for real use. Family history (Diabetes Pedigree Function) and BMI carried the most weight."
   },
   {
     "objectID": "projects/diabetes.html#pair-plot-of-features",
@@ -389,14 +396,14 @@
     "href": "projects/solarspell.html#approach",
     "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Approach",
-    "text": "Approach\n\nNormalized column names and coded categorical values\nLoaded cleaned tables into MySQL using SQLAlchemy\nProduced summary dashboards to explore regional trends"
+    "text": "Approach\n\nNormalized column names and coded categorical values\nLoaded cleaned tables into MySQL using SQLAlchemy\nProduced summary dashboards to explore regional trends\nUsed Python and the OpenAI API to tag written answers with a sentiment score and theme"
   },
   {
     "objectID": "projects/solarspell.html#results",
     "href": "projects/solarspell.html#results",
     "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Results",
-    "text": "Results\nDelivered a reusable ETL script and database that cut data prep time in half."
+    "text": "Results\nBuilt a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.\nAlso automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country."
   },
   {
     "objectID": "projects/solarspell.html#visuals",
@@ -466,6 +473,6 @@
     "href": "projects/solarspell.html#repo-live",
     "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/solarspell"
+    "text": "Repo / Live\n\nThe code for this project is not public."
   }
 ]

@@ -15,5 +15,15 @@
       "/notes/quarto-pages.html",
       "/notes/survey-cleaning.html"
     ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/airbnb.html",
+      "/projects/capstone.html",
+      "/projects/diabetes.html",
+      "/projects/f1.html",
+      "/projects/solarspell.html"
+    ]
   }
 ]
