@@ -4,91 +4,287 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Below are selected projects. For more, see my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Market Analysis\n\n\n\nEDA\n\n\nAirbnb\n\n\n\nExploring price, availability, and room type in Airbnb listings in New York.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Can News and Reddit Predict Stocks?\n\n\n\nML\n\n\nTime-Series\n\n\nPython\n\n\nWebscraping\n\n\nAPIs\n\n\n\nGroup project forecasting stock price changes with machine learning and deep learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: EDA & Modeling\n\n\n\nEDA\n\n\nML\n\n\nHealth\n\n\n\nExploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.\n\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Predicting Podium Finishes\n\n\n\nEDA\n\n\nML\n\n\nSports\n\n\n\nUsed Formula 1 history to see what gets a driver on the podium.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey ETL + MySQL + Analysis\n\n\n\nETL\n\n\nPython\n\n\nSQL\n\n\n\nCleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Below are selected projects. For more, see my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Market Analysis\n\n\n\nEDA\n\n\nAirbnb\n\n\n\nExploring price, availability, and room type in Airbnb listings in New York.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Can News and Reddit Predict Stocks?\n\n\n\nML\n\n\nTime-Series\n\n\nPython\n\n\nWebscraping\n\n\nAPIs\n\n\n\nGroup project forecasting stock price changes with machine learning and deep learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: EDA & Modeling\n\n\n\nEDA\n\n\nML\n\n\nHealth\n\n\n\nExploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.\n\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Predicting Podium Finishes\n\n\n\nEDA\n\n\nML\n\n\nSports\n\n\n\nUsed Formula 1 history to see what gets a driver on the podium.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey ETL + MySQL + Analysis\n\n\n\nETL\n\n\nPython\n\n\nSQL\n\n\n\nCleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.\n\n\n\n\n\n\n\n\n\n\n\n\n\nUFC: Can Stats Beat the Betting Favorite?\n\n\n\nML\n\n\nSports\n\n\nPython\n\n\n\nPredicting UFC fight winners from past stats, and comparing the models with the betting odds.\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects/f1.html",
-    "href": "projects/f1.html",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html",
+    "href": "projects/solarspell.html",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "",
-    "text": "Can we predict which drivers finish on the podium (top 3)?"
+    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
   },
   {
-    "objectID": "projects/f1.html#problem",
-    "href": "projects/f1.html#problem",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#problem",
+    "href": "projects/solarspell.html#problem",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "",
-    "text": "Can we predict which drivers finish on the podium (top 3)?"
+    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
   },
   {
-    "objectID": "projects/f1.html#data",
-    "href": "projects/f1.html#data",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#data",
+    "href": "projects/solarspell.html#data",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Data",
-    "text": "Data\nRace, driver and team results from 1950 to 2024, from the Formula 1 World Championship dataset on Kaggle."
+    "text": "Data\nCollected responses from multiple countries with varying schemas and encodings."
   },
   {
-    "objectID": "projects/f1.html#approach",
-    "href": "projects/f1.html#approach",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#approach",
+    "href": "projects/solarspell.html#approach",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Approach",
-    "text": "Approach\n\nMerged race, driver and team results\nExplored podiums by driver, team and starting position\nCompared logistic regression, KNN and random forest"
+    "text": "Approach\n\nNormalized column names and coded categorical values\nLoaded cleaned tables into MySQL using SQLAlchemy\nProduced summary dashboards to explore regional trends\nUsed Python and the OpenAI API to tag written answers with a sentiment score and theme"
   },
   {
-    "objectID": "projects/f1.html#results",
-    "href": "projects/f1.html#results",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#results",
+    "href": "projects/solarspell.html#results",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Results",
-    "text": "Results\nStarting position was the strongest predictor. KNN and random forest were right about 88% of the time, but always guessing “no podium” also gets about 88%. Random forest caught about a third of the actual podiums, so there is room to improve."
+    "text": "Results\nBuilt a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.\nAlso automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country."
   },
   {
-    "objectID": "projects/f1.html#visuals",
-    "href": "projects/f1.html#visuals",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#visuals",
+    "href": "projects/solarspell.html#visuals",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Visuals",
     "text": "Visuals"
   },
   {
-    "objectID": "projects/f1.html#top-10-drivers-by-podium-finishes",
-    "href": "projects/f1.html#top-10-drivers-by-podium-finishes",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Top 10 Drivers by Podium Finishes",
-    "text": "Top 10 Drivers by Podium Finishes\n\n\n\nBar chart of F1 drivers with the most podiums. Lewis Hamilton leads by a wide margin, followed by Michael Schumacher and Sebastian Vettel."
+    "objectID": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
+    "href": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "Sentiment Analysis results of all free-text responses from a Survey",
+    "text": "Sentiment Analysis results of all free-text responses from a Survey\n\n\n\nThis was collected through ChatGPT’s API. All qualitative and free-text responses were collected and given a summary(theme) and sentiment score"
   },
   {
-    "objectID": "projects/f1.html#feature-importance-random-forest",
-    "href": "projects/f1.html#feature-importance-random-forest",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Feature Importance (Random Forest)",
-    "text": "Feature Importance (Random Forest)\n\n\n\nPermutation importance for predicting race outcomes. Starting grid position dominates as the key predictor, ahead of fastest lap speed and round number."
+    "objectID": "projects/solarspell.html#top-themes-from-open-ended-responses",
+    "href": "projects/solarspell.html#top-themes-from-open-ended-responses",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "Top Themes from Open-Ended Responses",
+    "text": "Top Themes from Open-Ended Responses\n\n\n\nBar chart of the five most common themes explaining usefulness. “Resource availability” dominates, followed by affordability of technology, cost of books, cost of educational resources, and variety of tools."
   },
   {
-    "objectID": "projects/f1.html#correlation-heatmap-of-key-features",
-    "href": "projects/f1.html#correlation-heatmap-of-key-features",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Correlation Heatmap of Key Features",
-    "text": "Correlation Heatmap of Key Features\n\n\n\nHeatmap of relationships among grid, finishing position, laps, points, and podium_finish. Strong positive correlation between points and podiums is evident."
+    "objectID": "projects/solarspell.html#health-related-searches-in-lesotho",
+    "href": "projects/solarspell.html#health-related-searches-in-lesotho",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "Health-Related Searches in Lesotho",
+    "text": "Health-Related Searches in Lesotho\n\n\n\nHorizontal bar chart of search terms matched on SolarSPELL devices. “Cholera” overwhelms other topics (≈934 queries), ahead of generic “disease” (~94), “heart” (~47), “ill” (~41), “diabetes” (~36), and “hand washing” (~34), indicating content demand and potential outreach priorities."
   },
   {
-    "objectID": "projects/f1.html#top-10-constructors-by-podium-finishes",
-    "href": "projects/f1.html#top-10-constructors-by-podium-finishes",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Top 10 Constructors by Podium Finishes",
-    "text": "Top 10 Constructors by Podium Finishes\n\n\n\nFerrari leads all constructors in podiums, followed by McLaren and Williams—highlighting historical dominance."
+    "objectID": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
+    "href": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "CA Plots: Productivity Lift for Users",
+    "text": "CA Plots: Productivity Lift for Users\n\n\n\nSlide showing boxplots for Conservation Agriculture (CA) plots. SolarSPELL users have higher and more consistent yields, with median productivity ~49.15 Kg/Are vs ~45.00 Kg/Are for non-users."
   },
   {
-    "objectID": "projects/f1.html#performance-of-top-5-drivers-over-time",
-    "href": "projects/f1.html#performance-of-top-5-drivers-over-time",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Performance of Top 5 Drivers Over Time",
-    "text": "Performance of Top 5 Drivers Over Time\n\n\n\nTrends in points for Hamilton, Vettel, Verstappen, Alonso, and Räikkönen; shows eras of dominance and Verstappen’s rise."
+    "objectID": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
+    "href": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "SP Plots: Consistent Gains Across Methods",
+    "text": "SP Plots: Consistent Gains Across Methods\n\n\n\nStandard Practice (SP) plots show the same pattern: users’ median productivity ~38.00 Kg/Are vs ~30.46 Kg/Are for non-users. The note highlights similar gains observed for other crops grown with CA, reinforcing broad utility."
   },
   {
-    "objectID": "projects/f1.html#repo-live",
-    "href": "projects/f1.html#repo-live",
-    "title": "F1: Predicting Podium Finishes",
+    "objectID": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
+    "href": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "Knowledge Sharing: More Farmers Training Others",
+    "text": "Knowledge Sharing: More Farmers Training Others\n\n\n\nSimple bar chart comparing the share of farmers who trained peers. SolarSPELL users are more likely to teach others—~82% vs ~77% among non-users—underscoring community diffusion effects."
+  },
+  {
+    "objectID": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
+    "href": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "The “Wow” Stat: Amplified Community Impact",
+    "text": "The “Wow” Stat: Amplified Community Impact\n\n\n\nUsers train far more people on average (≈103 individuals per farmer) than non-users (≈42). The slide frames this as ROI and scalability: each user becomes a local knowledge hub."
+  },
+  {
+    "objectID": "projects/solarspell.html#implications-next-steps",
+    "href": "projects/solarspell.html#implications-next-steps",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "section": "Implications & Next Steps",
+    "text": "Implications & Next Steps\n\n\n\nSummary slide: (1) Proven model—evidence of better agricultural outcomes; (2) Leadership—users become educators, enabling sustainable development; (3) Expansion—strong case to target women coffee farmers to reduce gender gaps in access to information."
+  },
+  {
+    "objectID": "projects/solarspell.html#repo-live",
+    "href": "projects/solarspell.html#repo-live",
+    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
     "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/F1"
+    "text": "Repo / Live\n\nThe code for this project is not public."
+  },
+  {
+    "objectID": "projects/diabetes.html",
+    "href": "projects/diabetes.html",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "",
+    "text": "Investigated factors associated with diabetes progression to inform preventative care."
+  },
+  {
+    "objectID": "projects/diabetes.html#problem",
+    "href": "projects/diabetes.html#problem",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "",
+    "text": "Investigated factors associated with diabetes progression to inform preventative care."
+  },
+  {
+    "objectID": "projects/diabetes.html#data",
+    "href": "projects/diabetes.html#data",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Data",
+    "text": "Data\nUsed the publicly available dataset of patient measurements from the UCI repository."
+  },
+  {
+    "objectID": "projects/diabetes.html#approach",
+    "href": "projects/diabetes.html#approach",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Approach",
+    "text": "Approach\n\nCleaned outliers and imputed missing values\nVisualized relationships among clinical variables\nTrained a logistic regression and a neural network"
+  },
+  {
+    "objectID": "projects/diabetes.html#results",
+    "href": "projects/diabetes.html#results",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Results",
+    "text": "Results\nLogistic regression did best, with 77% accuracy against 68% for the neural network. It still missed about a third of the people with diabetes, so it is not ready for real use. Family history (Diabetes Pedigree Function) and BMI carried the most weight."
+  },
+  {
+    "objectID": "projects/diabetes.html#pair-plot-of-features",
+    "href": "projects/diabetes.html#pair-plot-of-features",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Pair Plot of Features",
+    "text": "Pair Plot of Features\n\n\n\nPairwise relationships between key health features (glucose, BMI, age, etc.) with diabetes outcome. Highlights clusters and potential separability between classes."
+  },
+  {
+    "objectID": "projects/diabetes.html#feature-distributions-by-outcome",
+    "href": "projects/diabetes.html#feature-distributions-by-outcome",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Feature Distributions by Outcome",
+    "text": "Feature Distributions by Outcome\n\n\n\nDistribution of each feature split by diabetes diagnosis. Shows clear separation for glucose and BMI between positive and negative cases."
+  },
+  {
+    "objectID": "projects/diabetes.html#correlation-heatmap",
+    "href": "projects/diabetes.html#correlation-heatmap",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Correlation Heatmap",
+    "text": "Correlation Heatmap\n\n\n\nCorrelation matrix of all features with outcome. Glucose and BMI show the strongest relationships with diabetes."
+  },
+  {
+    "objectID": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
+    "href": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Outcome by BMI, Age, and Pregnancy Risk",
+    "text": "Outcome by BMI, Age, and Pregnancy Risk\n\n\n\nGrouped analysis of diabetes outcome by BMI category, age group, and pregnancy risk. Obesity and higher pregnancy counts correlate with greater diabetes prevalence."
+  },
+  {
+    "objectID": "projects/diabetes.html#model-performance-comparison",
+    "href": "projects/diabetes.html#model-performance-comparison",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Model Performance Comparison",
+    "text": "Model Performance Comparison\n\n\n\nComparison of Logistic Regression vs Neural Network models. Logistic Regression provides balanced performance, while Neural Network struggles with recall and F1-score."
+  },
+  {
+    "objectID": "projects/diabetes.html#logistic-regression-feature-importance",
+    "href": "projects/diabetes.html#logistic-regression-feature-importance",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Logistic Regression Feature Importance",
+    "text": "Logistic Regression Feature Importance\n\n\n\nFeature importance from logistic regression coefficients. Diabetes Pedigree Function and BMI emerge as top predictors."
+  },
+  {
+    "objectID": "projects/diabetes.html#neural-network-feature-importance",
+    "href": "projects/diabetes.html#neural-network-feature-importance",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Neural Network Feature Importance",
+    "text": "Neural Network Feature Importance\n\n\n\nNeural network feature importance analysis. BMI, pregnancies, and glucose are the dominant drivers of prediction."
+  },
+  {
+    "objectID": "projects/diabetes.html#repo-live",
+    "href": "projects/diabetes.html#repo-live",
+    "title": "Diabetes: EDA & Modeling",
+    "section": "Repo / Live",
+    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DiabetesML"
+  },
+  {
+    "objectID": "projects/airbnb.html",
+    "href": "projects/airbnb.html",
+    "title": "Airbnb Market Analysis",
+    "section": "",
+    "text": "This analysis examines trends in Airbnb data to uncover insights about pricing and room types."
+  },
+  {
+    "objectID": "projects/airbnb.html#rentals-by-borough-room-type",
+    "href": "projects/airbnb.html#rentals-by-borough-room-type",
+    "title": "Airbnb Market Analysis",
+    "section": "Rentals by Borough & Room Type",
+    "text": "Rentals by Borough & Room Type\n\n\n\nDistribution of total rentals across NYC boroughs, broken down by room type. Manhattan dominates, with a mix of private rooms and entire homes."
+  },
+  {
+    "objectID": "projects/airbnb.html#average-price-by-borough",
+    "href": "projects/airbnb.html#average-price-by-borough",
+    "title": "Airbnb Market Analysis",
+    "section": "Average Price by Borough",
+    "text": "Average Price by Borough\n\n\n\nComparison of average nightly prices across boroughs. Manhattan is the most expensive by far, while the Bronx offers the most affordable stays."
+  },
+  {
+    "objectID": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
+    "href": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
+    "title": "Airbnb Market Analysis",
+    "section": "Spatial Price Distribution (Manhattan Focus)",
+    "text": "Spatial Price Distribution (Manhattan Focus)\n\n\n\nMap of average rental prices in Manhattan. Properties closer to Central Park and key attractions trend higher, while areas like Hell’s Kitchen are relatively cheaper."
+  },
+  {
+    "objectID": "projects/airbnb.html#growth-of-unique-hosts-over-time",
+    "href": "projects/airbnb.html#growth-of-unique-hosts-over-time",
+    "title": "Airbnb Market Analysis",
+    "section": "Growth of Unique Hosts Over Time",
+    "text": "Growth of Unique Hosts Over Time\n\n\n\nNumber of new Airbnb hosts entering the NYC market each year. Peak host growth occurred in 2015, followed by a decline due to market saturation and regulation."
+  },
+  {
+    "objectID": "projects/airbnb.html#repo-live",
+    "href": "projects/airbnb.html#repo-live",
+    "title": "Airbnb Market Analysis",
+    "section": "Repo / Live",
+    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/AnalysisWorks"
+  },
+  {
+    "objectID": "notes/survey-cleaning.html",
+    "href": "notes/survey-cleaning.html",
+    "title": "Survey Cleaning Tips",
+    "section": "",
+    "text": "Consistent categorical levels early\n\nDate parsing and timezone consistency\n\nDocument column renames in a README"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Manuelito",
+    "section": "",
+    "text": "I turn messy data into clear answers — with Python, SQL, and Tableau.\nExplore Projects »\nData Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running."
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Hi, I’m Manuelito",
+    "section": "Projects",
+    "text": "Projects"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
+  },
+  {
+    "objectID": "notes/quarto-pages.html",
+    "href": "notes/quarto-pages.html",
+    "title": "Quarto + GitHub Pages in 5 minutes",
+    "section": "",
+    "text": "Quarto project → git init → push to GitHub\n\nquarto publish gh-pages to deploy"
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Short write-ups and experiments.\n\n\n\n\n\n\n\n\n\n\nQuarto + GitHub Pages in 5 minutes\n\n\n\n\n\nMy exact steps to set up this site with gh-pages.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\n\n\nSurvey Cleaning Tips\n\n\n\n\n\nPractical patterns I used on SolarSPELL survey data.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/capstone.html",
@@ -196,283 +392,157 @@
     "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DATCapstone"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
+    "objectID": "projects/f1.html",
+    "href": "projects/f1.html",
+    "title": "F1: Predicting Podium Finishes",
     "section": "",
-    "text": "Short write-ups and experiments.\n\n\n\n\n\n\n\n\n\n\nQuarto + GitHub Pages in 5 minutes\n\n\n\n\n\nMy exact steps to set up this site with gh-pages.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\n\n\nSurvey Cleaning Tips\n\n\n\n\n\nPractical patterns I used on SolarSPELL survey data.\n\n\n\n\n\n\nAug 20, 2025\n\n\n\n\n\n\nNo matching items"
+    "text": "Can we predict which drivers finish on the podium (top 3)?"
   },
   {
-    "objectID": "notes/quarto-pages.html",
-    "href": "notes/quarto-pages.html",
-    "title": "Quarto + GitHub Pages in 5 minutes",
+    "objectID": "projects/f1.html#problem",
+    "href": "projects/f1.html#problem",
+    "title": "F1: Predicting Podium Finishes",
     "section": "",
-    "text": "Quarto project → git init → push to GitHub\n\nquarto publish gh-pages to deploy"
+    "text": "Can we predict which drivers finish on the podium (top 3)?"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Manuelito",
-    "section": "",
-    "text": "I turn messy data into clear answers — with Python, SQL, and Tableau.\nExplore Projects »\nData Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running."
-  },
-  {
-    "objectID": "index.html#projects",
-    "href": "index.html#projects",
-    "title": "Hi, I’m Manuelito",
-    "section": "Projects",
-    "text": "Projects"
-  },
-  {
-    "objectID": "notes/survey-cleaning.html",
-    "href": "notes/survey-cleaning.html",
-    "title": "Survey Cleaning Tips",
-    "section": "",
-    "text": "Consistent categorical levels early\n\nDate parsing and timezone consistency\n\nDocument column renames in a README"
-  },
-  {
-    "objectID": "projects/airbnb.html",
-    "href": "projects/airbnb.html",
-    "title": "Airbnb Market Analysis",
-    "section": "",
-    "text": "This analysis examines trends in Airbnb data to uncover insights about pricing and room types."
-  },
-  {
-    "objectID": "projects/airbnb.html#rentals-by-borough-room-type",
-    "href": "projects/airbnb.html#rentals-by-borough-room-type",
-    "title": "Airbnb Market Analysis",
-    "section": "Rentals by Borough & Room Type",
-    "text": "Rentals by Borough & Room Type\n\n\n\nDistribution of total rentals across NYC boroughs, broken down by room type. Manhattan dominates, with a mix of private rooms and entire homes."
-  },
-  {
-    "objectID": "projects/airbnb.html#average-price-by-borough",
-    "href": "projects/airbnb.html#average-price-by-borough",
-    "title": "Airbnb Market Analysis",
-    "section": "Average Price by Borough",
-    "text": "Average Price by Borough\n\n\n\nComparison of average nightly prices across boroughs. Manhattan is the most expensive by far, while the Bronx offers the most affordable stays."
-  },
-  {
-    "objectID": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
-    "href": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
-    "title": "Airbnb Market Analysis",
-    "section": "Spatial Price Distribution (Manhattan Focus)",
-    "text": "Spatial Price Distribution (Manhattan Focus)\n\n\n\nMap of average rental prices in Manhattan. Properties closer to Central Park and key attractions trend higher, while areas like Hell’s Kitchen are relatively cheaper."
-  },
-  {
-    "objectID": "projects/airbnb.html#growth-of-unique-hosts-over-time",
-    "href": "projects/airbnb.html#growth-of-unique-hosts-over-time",
-    "title": "Airbnb Market Analysis",
-    "section": "Growth of Unique Hosts Over Time",
-    "text": "Growth of Unique Hosts Over Time\n\n\n\nNumber of new Airbnb hosts entering the NYC market each year. Peak host growth occurred in 2015, followed by a decline due to market saturation and regulation."
-  },
-  {
-    "objectID": "projects/airbnb.html#repo-live",
-    "href": "projects/airbnb.html#repo-live",
-    "title": "Airbnb Market Analysis",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/AnalysisWorks"
-  },
-  {
-    "objectID": "projects/diabetes.html",
-    "href": "projects/diabetes.html",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "",
-    "text": "Investigated factors associated with diabetes progression to inform preventative care."
-  },
-  {
-    "objectID": "projects/diabetes.html#problem",
-    "href": "projects/diabetes.html#problem",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "",
-    "text": "Investigated factors associated with diabetes progression to inform preventative care."
-  },
-  {
-    "objectID": "projects/diabetes.html#data",
-    "href": "projects/diabetes.html#data",
-    "title": "Diabetes: EDA & Modeling",
+    "objectID": "projects/f1.html#data",
+    "href": "projects/f1.html#data",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Data",
-    "text": "Data\nUsed the publicly available dataset of patient measurements from the UCI repository."
+    "text": "Data\nRace, driver and team results from 1950 to 2024, from the Formula 1 World Championship dataset on Kaggle."
   },
   {
-    "objectID": "projects/diabetes.html#approach",
-    "href": "projects/diabetes.html#approach",
-    "title": "Diabetes: EDA & Modeling",
+    "objectID": "projects/f1.html#approach",
+    "href": "projects/f1.html#approach",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Approach",
-    "text": "Approach\n\nCleaned outliers and imputed missing values\nVisualized relationships among clinical variables\nTrained a logistic regression and a neural network"
+    "text": "Approach\n\nMerged race, driver and team results\nExplored podiums by driver, team and starting position\nCompared logistic regression, KNN and random forest"
   },
   {
-    "objectID": "projects/diabetes.html#results",
-    "href": "projects/diabetes.html#results",
-    "title": "Diabetes: EDA & Modeling",
+    "objectID": "projects/f1.html#results",
+    "href": "projects/f1.html#results",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Results",
-    "text": "Results\nLogistic regression did best, with 77% accuracy against 68% for the neural network. It still missed about a third of the people with diabetes, so it is not ready for real use. Family history (Diabetes Pedigree Function) and BMI carried the most weight."
+    "text": "Results\nStarting position was the strongest predictor. KNN and random forest were right about 88% of the time, but always guessing “no podium” also gets about 88%. Random forest caught about a third of the actual podiums, so there is room to improve."
   },
   {
-    "objectID": "projects/diabetes.html#pair-plot-of-features",
-    "href": "projects/diabetes.html#pair-plot-of-features",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Pair Plot of Features",
-    "text": "Pair Plot of Features\n\n\n\nPairwise relationships between key health features (glucose, BMI, age, etc.) with diabetes outcome. Highlights clusters and potential separability between classes."
-  },
-  {
-    "objectID": "projects/diabetes.html#feature-distributions-by-outcome",
-    "href": "projects/diabetes.html#feature-distributions-by-outcome",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Feature Distributions by Outcome",
-    "text": "Feature Distributions by Outcome\n\n\n\nDistribution of each feature split by diabetes diagnosis. Shows clear separation for glucose and BMI between positive and negative cases."
-  },
-  {
-    "objectID": "projects/diabetes.html#correlation-heatmap",
-    "href": "projects/diabetes.html#correlation-heatmap",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Correlation Heatmap",
-    "text": "Correlation Heatmap\n\n\n\nCorrelation matrix of all features with outcome. Glucose and BMI show the strongest relationships with diabetes."
-  },
-  {
-    "objectID": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
-    "href": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Outcome by BMI, Age, and Pregnancy Risk",
-    "text": "Outcome by BMI, Age, and Pregnancy Risk\n\n\n\nGrouped analysis of diabetes outcome by BMI category, age group, and pregnancy risk. Obesity and higher pregnancy counts correlate with greater diabetes prevalence."
-  },
-  {
-    "objectID": "projects/diabetes.html#model-performance-comparison",
-    "href": "projects/diabetes.html#model-performance-comparison",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Model Performance Comparison",
-    "text": "Model Performance Comparison\n\n\n\nComparison of Logistic Regression vs Neural Network models. Logistic Regression provides balanced performance, while Neural Network struggles with recall and F1-score."
-  },
-  {
-    "objectID": "projects/diabetes.html#logistic-regression-feature-importance",
-    "href": "projects/diabetes.html#logistic-regression-feature-importance",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Logistic Regression Feature Importance",
-    "text": "Logistic Regression Feature Importance\n\n\n\nFeature importance from logistic regression coefficients. Diabetes Pedigree Function and BMI emerge as top predictors."
-  },
-  {
-    "objectID": "projects/diabetes.html#neural-network-feature-importance",
-    "href": "projects/diabetes.html#neural-network-feature-importance",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Neural Network Feature Importance",
-    "text": "Neural Network Feature Importance\n\n\n\nNeural network feature importance analysis. BMI, pregnancies, and glucose are the dominant drivers of prediction."
-  },
-  {
-    "objectID": "projects/diabetes.html#repo-live",
-    "href": "projects/diabetes.html#repo-live",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DiabetesML"
-  },
-  {
-    "objectID": "projects/solarspell.html",
-    "href": "projects/solarspell.html",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "",
-    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
-  },
-  {
-    "objectID": "projects/solarspell.html#problem",
-    "href": "projects/solarspell.html#problem",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "",
-    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
-  },
-  {
-    "objectID": "projects/solarspell.html#data",
-    "href": "projects/solarspell.html#data",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Data",
-    "text": "Data\nCollected responses from multiple countries with varying schemas and encodings."
-  },
-  {
-    "objectID": "projects/solarspell.html#approach",
-    "href": "projects/solarspell.html#approach",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Approach",
-    "text": "Approach\n\nNormalized column names and coded categorical values\nLoaded cleaned tables into MySQL using SQLAlchemy\nProduced summary dashboards to explore regional trends\nUsed Python and the OpenAI API to tag written answers with a sentiment score and theme"
-  },
-  {
-    "objectID": "projects/solarspell.html#results",
-    "href": "projects/solarspell.html#results",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Results",
-    "text": "Results\nBuilt a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.\nAlso automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country."
-  },
-  {
-    "objectID": "projects/solarspell.html#visuals",
-    "href": "projects/solarspell.html#visuals",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "objectID": "projects/f1.html#visuals",
+    "href": "projects/f1.html#visuals",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Visuals",
     "text": "Visuals"
   },
   {
-    "objectID": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
-    "href": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Sentiment Analysis results of all free-text responses from a Survey",
-    "text": "Sentiment Analysis results of all free-text responses from a Survey\n\n\n\nThis was collected through ChatGPT’s API. All qualitative and free-text responses were collected and given a summary(theme) and sentiment score"
+    "objectID": "projects/f1.html#top-10-drivers-by-podium-finishes",
+    "href": "projects/f1.html#top-10-drivers-by-podium-finishes",
+    "title": "F1: Predicting Podium Finishes",
+    "section": "Top 10 Drivers by Podium Finishes",
+    "text": "Top 10 Drivers by Podium Finishes\n\n\n\nBar chart of F1 drivers with the most podiums. Lewis Hamilton leads by a wide margin, followed by Michael Schumacher and Sebastian Vettel."
   },
   {
-    "objectID": "projects/solarspell.html#top-themes-from-open-ended-responses",
-    "href": "projects/solarspell.html#top-themes-from-open-ended-responses",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Top Themes from Open-Ended Responses",
-    "text": "Top Themes from Open-Ended Responses\n\n\n\nBar chart of the five most common themes explaining usefulness. “Resource availability” dominates, followed by affordability of technology, cost of books, cost of educational resources, and variety of tools."
+    "objectID": "projects/f1.html#feature-importance-random-forest",
+    "href": "projects/f1.html#feature-importance-random-forest",
+    "title": "F1: Predicting Podium Finishes",
+    "section": "Feature Importance (Random Forest)",
+    "text": "Feature Importance (Random Forest)\n\n\n\nPermutation importance for predicting race outcomes. Starting grid position dominates as the key predictor, ahead of fastest lap speed and round number."
   },
   {
-    "objectID": "projects/solarspell.html#health-related-searches-in-lesotho",
-    "href": "projects/solarspell.html#health-related-searches-in-lesotho",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Health-Related Searches in Lesotho",
-    "text": "Health-Related Searches in Lesotho\n\n\n\nHorizontal bar chart of search terms matched on SolarSPELL devices. “Cholera” overwhelms other topics (≈934 queries), ahead of generic “disease” (~94), “heart” (~47), “ill” (~41), “diabetes” (~36), and “hand washing” (~34), indicating content demand and potential outreach priorities."
+    "objectID": "projects/f1.html#correlation-heatmap-of-key-features",
+    "href": "projects/f1.html#correlation-heatmap-of-key-features",
+    "title": "F1: Predicting Podium Finishes",
+    "section": "Correlation Heatmap of Key Features",
+    "text": "Correlation Heatmap of Key Features\n\n\n\nHeatmap of relationships among grid, finishing position, laps, points, and podium_finish. Strong positive correlation between points and podiums is evident."
   },
   {
-    "objectID": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
-    "href": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "CA Plots: Productivity Lift for Users",
-    "text": "CA Plots: Productivity Lift for Users\n\n\n\nSlide showing boxplots for Conservation Agriculture (CA) plots. SolarSPELL users have higher and more consistent yields, with median productivity ~49.15 Kg/Are vs ~45.00 Kg/Are for non-users."
+    "objectID": "projects/f1.html#top-10-constructors-by-podium-finishes",
+    "href": "projects/f1.html#top-10-constructors-by-podium-finishes",
+    "title": "F1: Predicting Podium Finishes",
+    "section": "Top 10 Constructors by Podium Finishes",
+    "text": "Top 10 Constructors by Podium Finishes\n\n\n\nFerrari leads all constructors in podiums, followed by McLaren and Williams—highlighting historical dominance."
   },
   {
-    "objectID": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
-    "href": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "SP Plots: Consistent Gains Across Methods",
-    "text": "SP Plots: Consistent Gains Across Methods\n\n\n\nStandard Practice (SP) plots show the same pattern: users’ median productivity ~38.00 Kg/Are vs ~30.46 Kg/Are for non-users. The note highlights similar gains observed for other crops grown with CA, reinforcing broad utility."
+    "objectID": "projects/f1.html#performance-of-top-5-drivers-over-time",
+    "href": "projects/f1.html#performance-of-top-5-drivers-over-time",
+    "title": "F1: Predicting Podium Finishes",
+    "section": "Performance of Top 5 Drivers Over Time",
+    "text": "Performance of Top 5 Drivers Over Time\n\n\n\nTrends in points for Hamilton, Vettel, Verstappen, Alonso, and Räikkönen; shows eras of dominance and Verstappen’s rise."
   },
   {
-    "objectID": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
-    "href": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Knowledge Sharing: More Farmers Training Others",
-    "text": "Knowledge Sharing: More Farmers Training Others\n\n\n\nSimple bar chart comparing the share of farmers who trained peers. SolarSPELL users are more likely to teach others—~82% vs ~77% among non-users—underscoring community diffusion effects."
-  },
-  {
-    "objectID": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
-    "href": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "The “Wow” Stat: Amplified Community Impact",
-    "text": "The “Wow” Stat: Amplified Community Impact\n\n\n\nUsers train far more people on average (≈103 individuals per farmer) than non-users (≈42). The slide frames this as ROI and scalability: each user becomes a local knowledge hub."
-  },
-  {
-    "objectID": "projects/solarspell.html#implications-next-steps",
-    "href": "projects/solarspell.html#implications-next-steps",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Implications & Next Steps",
-    "text": "Implications & Next Steps\n\n\n\nSummary slide: (1) Proven model—evidence of better agricultural outcomes; (2) Leadership—users become educators, enabling sustainable development; (3) Expansion—strong case to target women coffee farmers to reduce gender gaps in access to information."
-  },
-  {
-    "objectID": "projects/solarspell.html#repo-live",
-    "href": "projects/solarspell.html#repo-live",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "objectID": "projects/f1.html#repo-live",
+    "href": "projects/f1.html#repo-live",
+    "title": "F1: Predicting Podium Finishes",
     "section": "Repo / Live",
-    "text": "Repo / Live\n\nThe code for this project is not public."
+    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/F1"
+  },
+  {
+    "objectID": "projects/ufc.html",
+    "href": "projects/ufc.html",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "",
+    "text": "Can a fighter’s past stats predict who wins their next fight? This follows up on my 2023 project, which asked if it is better to be a striker or a grappler."
+  },
+  {
+    "objectID": "projects/ufc.html#problem",
+    "href": "projects/ufc.html#problem",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "",
+    "text": "Can a fighter’s past stats predict who wins their next fight? This follows up on my 2023 project, which asked if it is better to be a striker or a grappler."
+  },
+  {
+    "objectID": "projects/ufc.html#data",
+    "href": "projects/ufc.html#data",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Data",
+    "text": "Data\n6,743 UFC fights from February 2013 to October 2026, with fight stats and betting odds, from UFC Data by Noah Bair (CC BY 4.0)."
+  },
+  {
+    "objectID": "projects/ufc.html#approach",
+    "href": "projects/ufc.html#approach",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Approach",
+    "text": "Approach\n\nCalculated each fighter’s stats using only their earlier fights\nTrained on fights from 2015 to 2023 and tested on 2024 onwards\nCompared logistic regression, random forest and gradient boosting with picking the favorite"
+  },
+  {
+    "objectID": "projects/ufc.html#results",
+    "href": "projects/ufc.html#results",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Results",
+    "text": "Results\nStats alone picked the winner about 64% of the time. The betting favorite won 71% of the time, so stats did not beat the odds. Grapplers won 57% of their fights against strikers."
+  },
+  {
+    "objectID": "projects/ufc.html#model-accuracy",
+    "href": "projects/ufc.html#model-accuracy",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Model Accuracy",
+    "text": "Model Accuracy\n\n\n\nAccuracy on 984 fights from 2024 onwards. Picking the favorite is the bar to beat."
+  },
+  {
+    "objectID": "projects/ufc.html#striker-or-grappler",
+    "href": "projects/ufc.html#striker-or-grappler",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Striker or Grappler?",
+    "text": "Striker or Grappler?\n\n\n\nWin rate when a grappler fights a striker, across 423 fights. The black lines show the likely range."
+  },
+  {
+    "objectID": "projects/ufc.html#which-stats-separate-winners",
+    "href": "projects/ufc.html#which-stats-separate-winners",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Which Stats Separate Winners?",
+    "text": "Which Stats Separate Winners?\n\n\n\nHow often the fighter with the higher number wins. Older fighters lose more often."
+  },
+  {
+    "objectID": "projects/ufc.html#how-good-are-the-odds",
+    "href": "projects/ufc.html#how-good-are-the-odds",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "How Good Are the Odds?",
+    "text": "How Good Are the Odds?\n\n\n\nFavorites win about as often as the odds say they should."
+  },
+  {
+    "objectID": "projects/ufc.html#repo-live",
+    "href": "projects/ufc.html#repo-live",
+    "title": "UFC: Can Stats Beat the Betting Favorite?",
+    "section": "Repo / Live",
+    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/ufc-fight-predictor"
   }
 ]
