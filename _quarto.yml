@@ -4,17 +4,22 @@ project:
 
 website:
   title: "Manuelito Bagasina"
+  description: "Data analyst portfolio: Python, SQL and Tableau projects."
+  site-url: https://manuelbagasina.github.io/portfolio/
+  open-graph: true
   navbar:
     left:
       - href: index.qmd
         text: Home
       - href: projects.qmd
         text: Projects
-      - href: notes.qmd
-        text: Notes
     right:
       - icon: github
         href: https://github.com/ManuelBagasina
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/manuelito-bagasina/
+        aria-label: LinkedIn
   page-footer:
     left: "© 2026 Manuelito Bagasina"
     right: "Built with Quarto"

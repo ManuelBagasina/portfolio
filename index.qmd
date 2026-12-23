@@ -1,20 +1,27 @@
 ---
 title: "Hi, I'm Manuelito"
+pagetitle: "Manuelito Bagasina, Data Analyst"
+description-meta: "Data analyst portfolio: Python, SQL and Tableau projects in sports, surveys, health and housing data."
+image: images/ufc-4.png
+open-graph:
+  description: "Python, SQL and Tableau projects in sports, surveys, health and housing data."
 listing:
   contents: projects
   type: grid
-  sort: "date desc"
+  sort: "order"
   max-items: 6
   fields: [image, title, description]
 ---
 
-I turn messy data into clear answers — with **Python, SQL, and Tableau**.
+I turn messy data into clear answers with **Python, SQL and Tableau**.
 
-[Explore Projects »](projects.qmd){.btn .btn-primary}
+[See my projects](projects.qmd){.btn .btn-primary}
 
-Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.
+I'm a data analyst who works in Python, SQL and Tableau. I studied Data Science at Arizona State University and graduated magna cum laude in 2025.
 
-Outside of work I enjoy learning about history, boxing, hiking, weightlifting, and running.
+My projects range from cleaning survey data for a nonprofit to testing whether fight stats can beat the betting odds. I like checking results against a simple baseline and being clear about what the data can and can't show.
+
+Outside of work I enjoy history, boxing, hiking, weightlifting and running.
 
 - GitHub: <https://github.com/ManuelBagasina>
 - Email: <manuelito.bagasina3@gmail.com>
