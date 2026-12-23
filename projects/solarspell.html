@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Cleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.">
+<meta name="description" content="Cleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers.">
 
-<title>Manuelito Bagasina - SolarSPELL: Survey ETL + MySQL + Analysis</title>
+<title>Manuelito Bagasina - SolarSPELL: Survey Data Pipeline and Analysis</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -21,6 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -63,6 +64,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Manuelito Bagasina - SolarSPELL: Survey Data Pipeline and Analysis">
+<meta property="og:description" content="Cleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers.">
+<meta property="og:image" content="https://manuelbagasina.github.io/portfolio/images/solarspell-searches.png">
+<meta property="og:site-name" content="Manuelito Bagasina">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:alt" content="Bar chart of health-related searches in Lesotho. Cholera leads by far.">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -90,14 +98,15 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../projects.html" rel="" target="">
  <span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html" rel="" target="">
- <span class="menu-text">Notes</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/manuelito-bagasina/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -118,7 +127,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">SolarSPELL: Survey ETL + MySQL + Analysis</h1>
+<h1 class="title">SolarSPELL: Survey Data Pipeline and Analysis</h1>
   <div class="quarto-categories">
     <div class="quarto-category">ETL</div>
     <div class="quarto-category">Python</div>
@@ -128,7 +137,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Cleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.
+    Cleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers.
   </div>
 </div>
 
@@ -145,106 +154,93 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="problem" class="level2">
 <h2 class="anchored" data-anchor-id="problem">Problem</h2>
-<p>SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis.</p>
+<p>SolarSPELL runs offline digital libraries for communities with little or no internet. Its survey results came from several countries in different formats, so they could not be compared until they were cleaned.</p>
 </section>
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
-<p>Collected responses from multiple countries with varying schemas and encodings.</p>
+<p>Survey responses from several countries, plus search records from the libraries themselves.</p>
 </section>
 <section id="approach" class="level2">
 <h2 class="anchored" data-anchor-id="approach">Approach</h2>
 <ul>
-<li>Normalized column names and coded categorical values</li>
-<li>Loaded cleaned tables into MySQL using SQLAlchemy</li>
-<li>Produced summary dashboards to explore regional trends</li>
-<li>Used Python and the OpenAI API to tag written answers with a sentiment score and theme</li>
+<li>Standardized column names and categories across countries</li>
+<li>Loaded the clean tables into MySQL with SQLAlchemy</li>
+<li>Used Python and the OpenAI API to give each written answer a theme and a sentiment score</li>
+<li>Built summary dashboards in Tableau</li>
 </ul>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
-<p>Built a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.</p>
-<p>Also automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country.</p>
-</section>
-<section id="visuals" class="level2">
-<h2 class="anchored" data-anchor-id="visuals">Visuals</h2>
-</section>
-<section id="sentiment-analysis-results-of-all-free-text-responses-from-a-survey" class="level2">
-<h2 class="anchored" data-anchor-id="sentiment-analysis-results-of-all-free-text-responses-from-a-survey">Sentiment Analysis results of all free-text responses from a Survey</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell1.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">This was collected through ChatGPT’s API. All qualitative and free-text responses were collected and given a summary(theme) and sentiment score</figcaption>
-</figure>
-</div>
-</section>
-<section id="top-themes-from-open-ended-responses" class="level2">
-<h2 class="anchored" data-anchor-id="top-themes-from-open-ended-responses">Top Themes from Open-Ended Responses</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell2.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Bar chart of the five most common themes explaining usefulness. “Resource availability” dominates, followed by affordability of technology, cost of books, cost of educational resources, and variety of tools.</figcaption>
-</figure>
-</div>
-</section>
-<section id="health-related-searches-in-lesotho" class="level2">
-<h2 class="anchored" data-anchor-id="health-related-searches-in-lesotho">Health-Related Searches in Lesotho</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell3.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Horizontal bar chart of search terms matched on SolarSPELL devices. “Cholera” overwhelms other topics (≈934 queries), ahead of generic “disease” (~94), “heart” (~47), “ill” (~41), “diabetes” (~36), and “hand washing” (~34), indicating content demand and potential outreach priorities.</figcaption>
-</figure>
-</div>
-</section>
-<section id="ca-plots-productivity-lift-for-users" class="level2">
-<h2 class="anchored" data-anchor-id="ca-plots-productivity-lift-for-users">CA Plots: Productivity Lift for Users</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell4.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Slide showing boxplots for Conservation Agriculture (CA) plots. SolarSPELL users have higher and more consistent yields, with median productivity ~49.15 Kg/Are vs ~45.00 Kg/Are for non-users.</figcaption>
-</figure>
-</div>
-</section>
-<section id="sp-plots-consistent-gains-across-methods" class="level2">
-<h2 class="anchored" data-anchor-id="sp-plots-consistent-gains-across-methods">SP Plots: Consistent Gains Across Methods</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell5.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Standard Practice (SP) plots show the same pattern: users’ median productivity ~38.00 Kg/Are vs ~30.46 Kg/Are for non-users. The note highlights similar gains observed for other crops grown with CA, reinforcing broad utility.</figcaption>
-</figure>
-</div>
-</section>
-<section id="knowledge-sharing-more-farmers-training-others" class="level2">
-<h2 class="anchored" data-anchor-id="knowledge-sharing-more-farmers-training-others">Knowledge Sharing: More Farmers Training Others</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell6.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Simple bar chart comparing the share of farmers who trained peers. SolarSPELL users are more likely to teach others—~82% vs ~77% among non-users—underscoring community diffusion effects.</figcaption>
-</figure>
-</div>
-</section>
-<section id="the-wow-stat-amplified-community-impact" class="level2">
-<h2 class="anchored" data-anchor-id="the-wow-stat-amplified-community-impact">The “Wow” Stat: Amplified Community Impact</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell7.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Users train far more people on average (≈103 individuals per farmer) than non-users (≈42). The slide frames this as ROI and scalability: each user becomes a local knowledge hub.</figcaption>
-</figure>
-</div>
-</section>
-<section id="implications-next-steps" class="level2">
-<h2 class="anchored" data-anchor-id="implications-next-steps">Implications &amp; Next Steps</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/solarspell8.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Summary slide: (1) Proven model—evidence of better agricultural outcomes; (2) Leadership—users become educators, enabling sustainable development; (3) Expansion—strong case to target women coffee farmers to reduce gender gaps in access to information.</figcaption>
-</figure>
-</div>
-</section>
-<section id="repo-live" class="level2">
-<h2 class="anchored" data-anchor-id="repo-live">Repo / Live</h2>
 <ul>
-<li>The code for this project is not public.</li>
+<li>A reusable script now loads cleaned survey data into MySQL and feeds the Tableau dashboards.</li>
+<li>Tagging 261 written answers took about 4 minutes. By hand, it took about 1 hour per country.</li>
 </ul>
+</section>
+<section id="what-people-searched-for-in-lesotho" class="level2">
+<h2 class="anchored" data-anchor-id="what-people-searched-for-in-lesotho">What People Searched For in Lesotho</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/solarspell-searches.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Health-related searches on SolarSPELL libraries. Cholera had 934 searches, about 10 times more than the next term, “disease” (94).</figcaption>
+</figure>
+</div>
+</section>
+<section id="farmers-who-used-the-library-and-farmers-who-did-not" class="level2">
+<h2 class="anchored" data-anchor-id="farmers-who-used-the-library-and-farmers-who-did-not">Farmers Who Used the Library and Farmers Who Did Not</h2>
+<p>In a survey of farmers in Rwanda, SolarSPELL users did better on every measure below.</p>
+<table class="table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Users</th>
+<th>Non-users</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Median maize yield, Conservation Agriculture plots (kg/are)</td>
+<td>49.15</td>
+<td>45.00</td>
+</tr>
+<tr class="even">
+<td>Median maize yield, standard plots (kg/are)</td>
+<td>38.00</td>
+<td>30.46</td>
+</tr>
+<tr class="odd">
+<td>Farmers who trained others</td>
+<td>82%</td>
+<td>77%</td>
+</tr>
+<tr class="even">
+<td>Average number of people trained</td>
+<td>103</td>
+<td>42</td>
+</tr>
+</tbody>
+</table>
+<p>This compares two groups and does not prove that the library caused the difference. Farmers who chose to use it may already have been more active. The last row is an average, so a few very active trainers could pull it up.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/solarspell-ca.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Maize yield on Conservation Agriculture plots. The two groups overlap a lot, but the typical user has a slightly higher yield.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/solarspell-sp.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Maize yield on standard practice plots. The gap between typical farmers is larger here.</figcaption>
+</figure>
+</div>
+</section>
+<section id="code" class="level2">
+<h2 class="anchored" data-anchor-id="code">Code</h2>
+<p>The code for this project is not public.</p>
 
 
 </section>

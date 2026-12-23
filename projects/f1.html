@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Used Formula 1 history to see what gets a driver on the podium.">
+<meta name="description" content="Tested if machine learning can predict the top 3, then found that a simple rule finds more podiums.">
 
 <title>Manuelito Bagasina - F1: Predicting Podium Finishes</title>
 <style>
@@ -21,6 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -63,6 +64,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Manuelito Bagasina - F1: Predicting Podium Finishes">
+<meta property="og:description" content="Tested if machine learning can predict the top 3, then found that a simple rule finds more podiums.">
+<meta property="og:image" content="https://manuelbagasina.github.io/portfolio/images/f1-rule.png">
+<meta property="og:site-name" content="Manuelito Bagasina">
+<meta property="og:image:height" content="330">
+<meta property="og:image:width" content="840">
+<meta property="og:image:alt" content="Bar chart showing that picking the top 3 starters finds the most podiums.">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -90,14 +98,15 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../projects.html" rel="" target="">
  <span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html" rel="" target="">
- <span class="menu-text">Notes</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/manuelito-bagasina/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -128,7 +137,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Used Formula 1 history to see what gets a driver on the podium.
+    Tested if machine learning can predict the top 3, then found that a simple rule finds more podiums.
   </div>
 </div>
 
@@ -155,67 +164,83 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="approach">Approach</h2>
 <ul>
 <li>Merged race, driver and team results</li>
-<li>Explored podiums by driver, team and starting position</li>
 <li>Compared logistic regression, KNN and random forest</li>
+<li>Went back in 2026 and tested the models against simple rules</li>
 </ul>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
-<p>Starting position was the strongest predictor. KNN and random forest were right about 88% of the time, but always guessing “no podium” also gets about 88%. Random forest caught about a third of the actual podiums, so there is room to improve.</p>
-</section>
-<section id="visuals" class="level2">
-<h2 class="anchored" data-anchor-id="visuals">Visuals</h2>
-</section>
-<section id="top-10-drivers-by-podium-finishes" class="level2">
-<h2 class="anchored" data-anchor-id="top-10-drivers-by-podium-finishes">Top 10 Drivers by Podium Finishes</h2>
+<p><strong>A simple rule found more podiums than the models.</strong> Picking the top 3 starters is about as accurate as the random forest, but it finds far more of the actual podiums.</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Accuracy</th>
+<th>Podiums found</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Always say “no podium”</td>
+<td>87%</td>
+<td>0%</td>
+</tr>
+<tr class="even">
+<td>Random forest</td>
+<td>89%</td>
+<td>31%</td>
+</tr>
+<tr class="odd">
+<td>Random forest without lap speed</td>
+<td>89%</td>
+<td>42%</td>
+</tr>
+<tr class="even">
+<td>Pick the top 3 starters</td>
+<td>89%</td>
+<td>58%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Accuracy is misleading here.</strong> Most drivers miss the podium, so always saying “no” is already right 87% of the time.</li>
+<li><strong>Fastest lap speed was a poor feature.</strong> It is only known after the race, and it is missing for 70% of results. The model did better without it.</li>
+<li>The rule also won in five other random splits of the data, finding 52% to 59% of podiums against 38% to 40% for the random forest.</li>
+</ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/f1-1.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Bar chart of F1 drivers with the most podiums. Lewis Hamilton leads by a wide margin, followed by Michael Schumacher and Sebastian Vettel.</figcaption>
+<p><img src="../images/f1-rule.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Share of actual podium finishes that each method found.</figcaption>
 </figure>
 </div>
 </section>
-<section id="feature-importance-random-forest" class="level2">
-<h2 class="anchored" data-anchor-id="feature-importance-random-forest">Feature Importance (Random Forest)</h2>
+<section id="starting-position-matters-most" class="level2">
+<h2 class="anchored" data-anchor-id="starting-position-matters-most">Starting Position Matters Most</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/f1-2.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Permutation importance for predicting race outcomes. Starting grid position dominates as the key predictor, ahead of fastest lap speed and round number.</figcaption>
+<figcaption class="figure-caption">How much each feature helped the original random forest. Starting position (grid) is far ahead of fastest lap speed and round.</figcaption>
 </figure>
 </div>
 </section>
-<section id="correlation-heatmap-of-key-features" class="level2">
-<h2 class="anchored" data-anchor-id="correlation-heatmap-of-key-features">Correlation Heatmap of Key Features</h2>
+<section id="podiums-by-driver-and-team" class="level2">
+<h2 class="anchored" data-anchor-id="podiums-by-driver-and-team">Podiums by Driver and Team</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/f1-3.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Heatmap of relationships among grid, finishing position, laps, points, and podium_finish. Strong positive correlation between points and podiums is evident.</figcaption>
+<p><img src="../images/f1-1.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Lewis Hamilton leads with 199 podiums, followed by Michael Schumacher (155) and Sebastian Vettel (122).</figcaption>
 </figure>
 </div>
-</section>
-<section id="top-10-constructors-by-podium-finishes" class="level2">
-<h2 class="anchored" data-anchor-id="top-10-constructors-by-podium-finishes">Top 10 Constructors by Podium Finishes</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/f1-4.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Ferrari leads all constructors in podiums, followed by McLaren and Williams—highlighting historical dominance.</figcaption>
+<figcaption class="figure-caption">Ferrari leads with 829 podiums, followed by McLaren (496) and Williams (314).</figcaption>
 </figure>
 </div>
 </section>
-<section id="performance-of-top-5-drivers-over-time" class="level2">
-<h2 class="anchored" data-anchor-id="performance-of-top-5-drivers-over-time">Performance of Top 5 Drivers Over Time</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/f1-5.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Trends in points for Hamilton, Vettel, Verstappen, Alonso, and Räikkönen; shows eras of dominance and Verstappen’s rise.</figcaption>
-</figure>
-</div>
-</section>
-<section id="repo-live" class="level2">
-<h2 class="anchored" data-anchor-id="repo-live">Repo / Live</h2>
-<ul>
-<li>Code: <a href="https://github.com/ManuelBagasina/F1" class="uri">https://github.com/ManuelBagasina/F1</a></li>
-</ul>
+<section id="code" class="level2">
+<h2 class="anchored" data-anchor-id="code">Code</h2>
+<p><a href="https://github.com/ManuelBagasina/F1" class="uri">https://github.com/ManuelBagasina/F1</a></p>
 
 
 </section>

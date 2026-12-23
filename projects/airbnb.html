@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Exploring price, availability, and room type in Airbnb listings in New York.">
+<meta name="description" content="Used Tableau and Python to compare 41,533 listings, and showed why the average price misleads.">
 
-<title>Manuelito Bagasina - Airbnb Market Analysis</title>
+<title>Manuelito Bagasina - Airbnb: What Does a Night in New York Cost?</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -21,6 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -63,6 +64,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Manuelito Bagasina - Airbnb: What Does a Night in New York Cost?">
+<meta property="og:description" content="Used Tableau and Python to compare 41,533 listings, and showed why the average price misleads.">
+<meta property="og:image" content="https://manuelbagasina.github.io/portfolio/images/airbnb-map.jpg">
+<meta property="og:site-name" content="Manuelito Bagasina">
+<meta property="og:image:alt" content="Map of Airbnb listings in Midtown Manhattan.">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -90,14 +96,15 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../projects.html" rel="" target="">
  <span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html" rel="" target="">
- <span class="menu-text">Notes</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/manuelito-bagasina/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -118,16 +125,17 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Airbnb Market Analysis</h1>
+<h1 class="title">Airbnb: What Does a Night in New York Cost?</h1>
   <div class="quarto-categories">
     <div class="quarto-category">EDA</div>
-    <div class="quarto-category">Airbnb</div>
+    <div class="quarto-category">Tableau</div>
+    <div class="quarto-category">Python</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    Exploring price, availability, and room type in Airbnb listings in New York.
+    Used Tableau and Python to compare 41,533 listings, and showed why the average price misleads.
   </div>
 </div>
 
@@ -142,48 +150,68 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
-<p>This analysis examines trends in Airbnb data to uncover insights about pricing and room types.</p>
-<section id="rentals-by-borough-room-type" class="level2">
-<h2 class="anchored" data-anchor-id="rentals-by-borough-room-type">Rentals by Borough &amp; Room Type</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/airbnb-1.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Distribution of total rentals across NYC boroughs, broken down by room type. Manhattan dominates, with a mix of private rooms and entire homes.</figcaption>
-</figure>
-</div>
+<section id="problem" class="level2">
+<h2 class="anchored" data-anchor-id="problem">Problem</h2>
+<p>How do Airbnb prices and room types differ across New York City?</p>
 </section>
-<section id="average-price-by-borough" class="level2">
-<h2 class="anchored" data-anchor-id="average-price-by-borough">Average Price by Borough</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/airbnb-2.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Comparison of average nightly prices across boroughs. Manhattan is the most expensive by far, while the Bronx offers the most affordable stays.</figcaption>
-</figure>
-</div>
+<section id="data" class="level2">
+<h2 class="anchored" data-anchor-id="data">Data</h2>
+<p>41,533 New York City listings from December 2022.</p>
 </section>
-<section id="spatial-price-distribution-manhattan-focus" class="level2">
-<h2 class="anchored" data-anchor-id="spatial-price-distribution-manhattan-focus">Spatial Price Distribution (Manhattan Focus)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/airbnb-3.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Map of average rental prices in Manhattan. Properties closer to Central Park and key attractions trend higher, while areas like Hell’s Kitchen are relatively cheaper.</figcaption>
-</figure>
-</div>
-</section>
-<section id="growth-of-unique-hosts-over-time" class="level2">
-<h2 class="anchored" data-anchor-id="growth-of-unique-hosts-over-time">Growth of Unique Hosts Over Time</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/airbnb-4.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Number of new Airbnb hosts entering the NYC market each year. Peak host growth occurred in 2015, followed by a decline due to market saturation and regulation.</figcaption>
-</figure>
-</div>
-</section>
-<section id="repo-live" class="level2">
-<h2 class="anchored" data-anchor-id="repo-live">Repo / Live</h2>
+<section id="approach" class="level2">
+<h2 class="anchored" data-anchor-id="approach">Approach</h2>
 <ul>
-<li>Code: <a href="https://github.com/ManuelBagasina/AnalysisWorks" class="uri">https://github.com/ManuelBagasina/AnalysisWorks</a></li>
+<li>Explored the listings in Tableau</li>
+<li>Redid the price and host charts in Python after finding that the averages were misleading</li>
 </ul>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<ul>
+<li><strong>A typical Manhattan listing costs $175 a night, not $302.</strong> The average is much higher because of a few extreme prices, up to $19,750.</li>
+<li><strong>The Bronx and Queens are the cheapest</strong>, at about $90 for a typical listing.</li>
+<li><strong>Manhattan and Brooklyn have about 80% of all listings.</strong></li>
+</ul>
+</section>
+<section id="typical-and-average-prices" class="level2">
+<h2 class="anchored" data-anchor-id="typical-and-average-prices">Typical and Average Prices</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/airbnb-price.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Half of all listings cost less than the median, so it is a better guide to what a guest would pay.</figcaption>
+</figure>
+</div>
+</section>
+<section id="most-expensive-manhattan-neighborhoods" class="level2">
+<h2 class="anchored" data-anchor-id="most-expensive-manhattan-neighborhoods">Most Expensive Manhattan Neighborhoods</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/airbnb-neighborhoods.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">The Theater District has the highest typical price, at $421 a night.</figcaption>
+</figure>
+</div>
+</section>
+<section id="room-types-by-borough" class="level2">
+<h2 class="anchored" data-anchor-id="room-types-by-borough">Room Types by Borough</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/airbnb-rooms.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">Entire homes are the most common type in Manhattan and Brooklyn. Private rooms lead in Queens and the Bronx. Made in Tableau.</figcaption>
+</figure>
+</div>
+</section>
+<section id="when-hosts-joined" class="level2">
+<h2 class="anchored" data-anchor-id="when-hosts-joined">When Hosts Joined</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/airbnb-hosts.png" class="img-fluid figure-img"></p>
+<figcaption class="figure-caption">More of these hosts joined in 2015 than in any other year. This only counts hosts who still had a listing in December 2022, so it does not show everyone who ever joined.</figcaption>
+</figure>
+</div>
+</section>
+<section id="code" class="level2">
+<h2 class="anchored" data-anchor-id="code">Code</h2>
+<p><a href="https://github.com/ManuelBagasina/AnalysisWorks" class="uri">https://github.com/ManuelBagasina/AnalysisWorks</a></p>
 
 
 </section>

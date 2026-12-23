@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Group project forecasting stock price changes with machine learning and deep learning.">
+<meta name="description" content="Group project testing if news, Reddit posts and economic data can predict stock price changes.">
 
 <title>Manuelito Bagasina - Capstone: Can News and Reddit Predict Stocks?</title>
 <style>
@@ -64,6 +64,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Manuelito Bagasina - Capstone: Can News and Reddit Predict Stocks?">
+<meta property="og:description" content="Group project testing if news, Reddit posts and economic data can predict stock price changes.">
+<meta property="og:image" content="https://manuelbagasina.github.io/portfolio/images/dat-capstone-4.png">
+<meta property="og:site-name" content="Manuelito Bagasina">
+<meta property="og:image:height" content="590">
+<meta property="og:image:width" content="1389">
+<meta property="og:image:alt" content="Line chart of actual and predicted 1-day price changes for Microsoft.">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -91,14 +98,15 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../projects.html" rel="" target="">
  <span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html" rel="" target="">
- <span class="menu-text">Notes</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/manuelito-bagasina/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -131,7 +139,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Group project forecasting stock price changes with machine learning and deep learning.
+    Group project testing if news, Reddit posts and economic data can predict stock price changes.
   </div>
 </div>
 
@@ -152,106 +160,47 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
-<p>Combined stock prices, company financials, economic data, and news and Reddit sentiment. We used web scraping and APIs to gather these.</p>
+<p>Stock prices, company financials, economic data, and news and Reddit sentiment, collected with web scraping and APIs.</p>
 </section>
 <section id="approach" class="level2">
 <h2 class="anchored" data-anchor-id="approach">Approach</h2>
 <ul>
-<li>Cleaned and merged time-series</li>
-<li>Explored patterns and seasonality</li>
-<li>Trained Random Forest, LightGBM, XGBoost, LSTM, and TFT models</li>
+<li>Cleaned the sources and merged them into one timeline</li>
+<li>Checked which features moved with price changes 1 day, 1 week, 1 month and 1 year ahead</li>
+<li>Trained Random Forest, LightGBM, XGBoost, LSTM and TFT models</li>
 </ul>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
 <p>None of the models predicted price changes well, and 1 month and 1 year ahead were the hardest.</p>
 </section>
-<section id="top-correlations-by-horizon" class="level2">
-<h2 class="anchored" data-anchor-id="top-correlations-by-horizon">Top Correlations by Horizon</h2>
+<section id="which-features-moved-with-price-changes" class="level2">
+<h2 class="anchored" data-anchor-id="which-features-moved-with-price-changes">Which Features Moved With Price Changes?</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/dat-capstone-1.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Top 10 features correlated with returns at 1‑day/1‑week/1‑month/1‑year. Short‑term is sentiment‑heavy (news/Reddit, PPI), while longer horizons shift to macro fundamentals (housing starts, retail sales, PCE, GDP).</figcaption>
+<figcaption class="figure-caption">The 10 strongest links for each time frame. For 1 day ahead, the strongest was positive news at about 0.11, which is weak. The 1-year links look stronger, but prices and economic data both follow long trends, so that alone does not mean one predicts the other.</figcaption>
 </figure>
 </div>
 </section>
-<section id="day-ma-price-vs-positive-news-sentiment" class="level2">
-<h2 class="anchored" data-anchor-id="day-ma-price-vs-positive-news-sentiment">30‑Day MA: Price vs Positive News Sentiment</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-2.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">MSFT closing price plotted against positive‑news sentiment . Broad co‑movement shows optimism tends to align with price uptrends.</figcaption>
-</figure>
-</div>
-</section>
-<section id="high-positive-sentiment-events-on-price" class="level2">
-<h2 class="anchored" data-anchor-id="high-positive-sentiment-events-on-price">High Positive Sentiment Events on Price</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-3.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">Red markers flag dates with unusually high positive sentiment overlaid on price.</figcaption>
-</figure>
-</div>
-</section>
-<section id="day-ahead-actual-vs-predicted-random-forest" class="level2">
-<h2 class="anchored" data-anchor-id="day-ahead-actual-vs-predicted-random-forest">1‑Day Ahead: Actual vs Predicted (Random Forest)</h2>
+<section id="predicted-and-actual-changes" class="level2">
+<h2 class="anchored" data-anchor-id="predicted-and-actual-changes">Predicted and Actual Changes</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/dat-capstone-4.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">RF predictions (orange) versus actual 1‑day returns. Captures direction reasonably but smooths away extreme spikes.</figcaption>
+<figcaption class="figure-caption">Microsoft, 1 day ahead, Random Forest. The predictions (orange) stay in a narrow range and miss the largest moves.</figcaption>
 </figure>
 </div>
-</section>
-<section id="day-ahead-actual-vs-predicted-lightgbm" class="level2">
-<h2 class="anchored" data-anchor-id="day-ahead-actual-vs-predicted-lightgbm">1‑Day Ahead: Actual vs Predicted (LightGBM)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-5.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">LGBM 1‑day forecasts. Smoother than actuals; tracks trend changes with modest lag and underestimates large moves.</figcaption>
-</figure>
-</div>
-</section>
-<section id="day-ahead-actual-vs-predicted-xgboost" class="level2">
-<h2 class="anchored" data-anchor-id="day-ahead-actual-vs-predicted-xgboost">1‑Day Ahead: Actual vs Predicted (XGBoost)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-6.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">XGB 1‑day forecasts. Similar bias toward conservative magnitudes, with stable tracking of mean‑reverting behavior.</figcaption>
-</figure>
-</div>
-</section>
-<section id="week-ahead-actual-vs-predicted-random-forest" class="level2">
-<h2 class="anchored" data-anchor-id="week-ahead-actual-vs-predicted-random-forest">1‑Week Ahead: Actual vs Predicted (Random Forest)</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/dat-capstone-7.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">RF 1‑week horizon. Directional fit remains, but volatility amplification at this horizon widens miss on extremes.</figcaption>
+<figcaption class="figure-caption">Microsoft, 1 week ahead, Random Forest. The misses are larger over a longer time frame.</figcaption>
 </figure>
 </div>
 </section>
-<section id="week-ahead-actual-vs-predicted-lightgbm" class="level2">
-<h2 class="anchored" data-anchor-id="week-ahead-actual-vs-predicted-lightgbm">1‑Week Ahead: Actual vs Predicted (LightGBM)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-8.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">LGBM 1‑week forecasts. Predictions stay close to zero and change slowly, good at trend, weak on amplitude.</figcaption>
-</figure>
-</div>
-</section>
-<section id="week-ahead-actual-vs-predicted-xgboost" class="level2">
-<h2 class="anchored" data-anchor-id="week-ahead-actual-vs-predicted-xgboost">1‑Week Ahead: Actual vs Predicted (XGBoost)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/dat-capstone-9.png" class="img-fluid figure-img"></p>
-<figcaption class="figure-caption">XGB 1‑week horizon. Best smoothness among the three but still underestimates sharp drops/spikes typical of weekly returns.</figcaption>
-</figure>
-</div>
-</section>
-<section id="repo-live" class="level2">
-<h2 class="anchored" data-anchor-id="repo-live">Repo / Live</h2>
-<ul>
-<li>Code: <a href="https://github.com/ManuelBagasina/DATCapstone" class="uri">https://github.com/ManuelBagasina/DATCapstone</a></li>
-</ul>
+<section id="code" class="level2">
+<h2 class="anchored" data-anchor-id="code">Code</h2>
+<p><a href="https://github.com/ManuelBagasina/DATCapstone" class="uri">https://github.com/ManuelBagasina/DATCapstone</a></p>
 
 
 </section>
