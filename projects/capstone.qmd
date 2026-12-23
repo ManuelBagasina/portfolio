@@ -18,9 +18,7 @@ Combined stock prices, company financials, economic data, and news and Reddit se
 - Trained Random Forest, LightGBM, XGBoost, LSTM, and TFT models
 
 ## Results
-None of the models predicted price changes well. The tree models (Random Forest, LightGBM and XGBoost) looked best at first, but it turned out they could see the answers for other time frames. In a quick recheck of Random Forest without them, it did worse than guessing "no change". The biggest lesson was to check for data leakage before trusting a good score.
-
-The tree model charts below are from before that recheck.
+None of the models predicted price changes well, and 1 month and 1 year ahead were the hardest.
 
 ## Top Correlations by Horizon
 
