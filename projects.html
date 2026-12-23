@@ -94,6 +94,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Manuelito Bagasina - Projects">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://manuelbagasina.github.io/portfolio/images/ufc-4.png">
+<meta property="og:site-name" content="Manuelito Bagasina">
+<meta property="og:image:height" content="364">
+<meta property="og:image:width" content="784">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -121,14 +127,15 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./projects.html" rel="" target="" aria-current="page">
  <span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./notes.html" rel="" target="">
- <span class="menu-text">Notes</span></a>
-  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/ManuelBagasina" rel="" target=""><i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+ <span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/manuelito-bagasina/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -164,43 +171,74 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
-<p>Below are selected projects. For more, see my GitHub.</p>
+<p>These are my main projects. Smaller ones are on <a href="https://github.com/ManuelBagasina">my GitHub</a>.</p>
 
 
 
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="EDA,Airbnb" data-listing-file-modified-sort="1755812678000" data-listing-reading-time-sort="1">
-<a href="./projects/airbnb.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="ML,Sports,Python" data-listing-file-modified-sort="1797997405137" data-listing-reading-time-sort="1">
+<a href="./projects/ufc.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="./images/airbnb-3.png" class="thumbnail-image card-img" style="height: 150px;" alt="Heatmap of Airbnb pricing based on location">
+<img src="./images/ufc-4.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart comparing model accuracy with picking the favorite.">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Airbnb Market Analysis
+UFC: Can Stats Beat the Betting Favorite?
 </h5>
 <div class="listing-categories">
-<div class="listing-category" onclick="window.quartoListingCategory('EDA'); return false;">
-EDA
+<div class="listing-category" onclick="window.quartoListingCategory('ML'); return false;">
+ML
 </div>
-<div class="listing-category" onclick="window.quartoListingCategory('Airbnb'); return false;">
-Airbnb
+<div class="listing-category" onclick="window.quartoListingCategory('Sports'); return false;">
+Sports
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Python'); return false;">
+Python
 </div>
 </div>
 <div class="card-text listing-description">
-Exploring price, availability, and room type in Airbnb listings in New York.
+Predicting UFC fight winners from past stats, and comparing the models with the betting odds.
 </div>
 </div>
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="ML,Time-Series,Python,Webscraping,APIs" data-listing-file-modified-sort="1797991492143" data-listing-reading-time-sort="2">
+<div class="g-col-1" data-index="1" data-categories="ETL,Python,SQL" data-listing-file-modified-sort="1797997405104" data-listing-reading-time-sort="2">
+<a href="./projects/solarspell.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img src="./images/solarspell-searches.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart of health-related searches in Lesotho. Cholera leads by far.">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+SolarSPELL: Survey Data Pipeline and Analysis
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('ETL'); return false;">
+ETL
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Python'); return false;">
+Python
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('SQL'); return false;">
+SQL
+</div>
+</div>
+<div class="card-text listing-description">
+Cleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="ML,Time-Series,Python,Webscraping,APIs" data-listing-file-modified-sort="1797997405088" data-listing-reading-time-sort="1">
 <a href="./projects/capstone.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="./images/dat-capstone-1.png" class="thumbnail-image card-img" style="height: 150px;" alt="Top Correlations by Horizon">
+<img src="./images/dat-capstone-4.png" class="thumbnail-image card-img" style="height: 150px;" alt="Line chart of actual and predicted 1-day price changes for Microsoft.">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -224,45 +262,17 @@ APIs
 </div>
 </div>
 <div class="card-text listing-description">
-Group project forecasting stock price changes with machine learning and deep learning.
+Group project testing if news, Reddit posts and economic data can predict stock price changes.
 </div>
 </div>
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="EDA,ML,Health" data-listing-file-modified-sort="1797989961508" data-listing-reading-time-sort="2">
-<a href="./projects/diabetes.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img src="./images/diabetes-1.png" class="thumbnail-image card-img" style="height: 150px;" alt="Pair plot of health features by diabetes outcome.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Diabetes: EDA &amp; Modeling
-</h5>
-<div class="listing-categories">
-<div class="listing-category" onclick="window.quartoListingCategory('EDA'); return false;">
-EDA
-</div>
-<div class="listing-category" onclick="window.quartoListingCategory('ML'); return false;">
-ML
-</div>
-<div class="listing-category" onclick="window.quartoListingCategory('Health'); return false;">
-Health
-</div>
-</div>
-<div class="card-text listing-description">
-Exploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="EDA,ML,Sports" data-listing-file-modified-sort="1797989961542" data-listing-reading-time-sort="2">
+<div class="g-col-1" data-index="3" data-categories="EDA,ML,Sports" data-listing-file-modified-sort="1797997405088" data-listing-reading-time-sort="2">
 <a href="./projects/f1.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="./images/f1-1.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart of the 10 drivers with the most podiums.">
+<img src="./images/f1-rule.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart showing that picking the top 3 starters finds the most podiums.">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -280,63 +290,63 @@ Sports
 </div>
 </div>
 <div class="card-text listing-description">
-Used Formula 1 history to see what gets a driver on the podium.
+Tested if machine learning can predict the top 3, then found that a simple rule finds more podiums.
 </div>
 </div>
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="ETL,Python,SQL" data-listing-file-modified-sort="1797990358688" data-listing-reading-time-sort="2">
-<a href="./projects/solarspell.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="4" data-categories="EDA,ML,Health" data-listing-file-modified-sort="1797997405088" data-listing-reading-time-sort="2">
+<a href="./projects/diabetes.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="./images/solarspell1.png" class="thumbnail-image card-img" style="height: 150px;" alt="Sentiment results from survey responses.">
+<img src="./images/diabetes-importance.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart of model weights. Glucose is the largest, followed by BMI.">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-SolarSPELL: Survey ETL + MySQL + Analysis
+Diabetes: Which Health Measures Matter Most?
 </h5>
 <div class="listing-categories">
-<div class="listing-category" onclick="window.quartoListingCategory('ETL'); return false;">
-ETL
+<div class="listing-category" onclick="window.quartoListingCategory('EDA'); return false;">
+EDA
 </div>
-<div class="listing-category" onclick="window.quartoListingCategory('Python'); return false;">
-Python
-</div>
-<div class="listing-category" onclick="window.quartoListingCategory('SQL'); return false;">
-SQL
-</div>
-</div>
-<div class="card-text listing-description">
-Cleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="ML,Sports,Python" data-listing-file-modified-sort="1797990030390" data-listing-reading-time-sort="1">
-<a href="./projects/ufc.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img src="./images/ufc-4.png" class="thumbnail-image card-img" style="height: 150px;" alt="Bar chart comparing model accuracy with picking the favorite.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-UFC: Can Stats Beat the Betting Favorite?
-</h5>
-<div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('ML'); return false;">
 ML
 </div>
-<div class="listing-category" onclick="window.quartoListingCategory('Sports'); return false;">
-Sports
+<div class="listing-category" onclick="window.quartoListingCategory('Health'); return false;">
+Health
+</div>
+</div>
+<div class="card-text listing-description">
+Compared two models that predict diabetes, and corrected a scaling mistake that hid the top factor.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="5" data-categories="EDA,Tableau,Python" data-listing-file-modified-sort="1797997405071" data-listing-reading-time-sort="1">
+<a href="./projects/airbnb.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img src="./images/airbnb-map.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="Map of Airbnb listings in Midtown Manhattan.">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Airbnb: What Does a Night in New York Cost?
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('EDA'); return false;">
+EDA
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Tableau'); return false;">
+Tableau
 </div>
 <div class="listing-category" onclick="window.quartoListingCategory('Python'); return false;">
 Python
 </div>
 </div>
 <div class="card-text listing-description">
-Predicting UFC fight winners from past stats, and comparing the models with the betting odds.
+Used Tableau and Python to compare 41,533 listings, and showed why the average price misleads.
 </div>
 </div>
 </div>

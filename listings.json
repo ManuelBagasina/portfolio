@@ -2,23 +2,23 @@
   {
     "listing": "/projects.html",
     "items": [
-      "/projects/airbnb.html",
-      "/projects/capstone.html",
-      "/projects/diabetes.html",
-      "/projects/f1.html",
+      "/projects/ufc.html",
       "/projects/solarspell.html",
-      "/projects/ufc.html"
+      "/projects/capstone.html",
+      "/projects/f1.html",
+      "/projects/diabetes.html",
+      "/projects/airbnb.html"
     ]
   },
   {
     "listing": "/index.html",
     "items": [
-      "/projects/airbnb.html",
-      "/projects/capstone.html",
-      "/projects/diabetes.html",
-      "/projects/f1.html",
+      "/projects/ufc.html",
       "/projects/solarspell.html",
-      "/projects/ufc.html"
+      "/projects/capstone.html",
+      "/projects/f1.html",
+      "/projects/diabetes.html",
+      "/projects/airbnb.html"
     ]
   },
   {

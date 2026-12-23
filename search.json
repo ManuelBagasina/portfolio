@@ -4,245 +4,196 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Below are selected projects. For more, see my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb Market Analysis\n\n\n\nEDA\n\n\nAirbnb\n\n\n\nExploring price, availability, and room type in Airbnb listings in New York.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Can News and Reddit Predict Stocks?\n\n\n\nML\n\n\nTime-Series\n\n\nPython\n\n\nWebscraping\n\n\nAPIs\n\n\n\nGroup project forecasting stock price changes with machine learning and deep learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: EDA & Modeling\n\n\n\nEDA\n\n\nML\n\n\nHealth\n\n\n\nExploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance.\n\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Predicting Podium Finishes\n\n\n\nEDA\n\n\nML\n\n\nSports\n\n\n\nUsed Formula 1 history to see what gets a driver on the podium.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey ETL + MySQL + Analysis\n\n\n\nETL\n\n\nPython\n\n\nSQL\n\n\n\nCleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis.\n\n\n\n\n\n\n\n\n\n\n\n\n\nUFC: Can Stats Beat the Betting Favorite?\n\n\n\nML\n\n\nSports\n\n\nPython\n\n\n\nPredicting UFC fight winners from past stats, and comparing the models with the betting odds.\n\n\n\n\n\n\n\nNo matching items"
+    "text": "These are my main projects. Smaller ones are on my GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUFC: Can Stats Beat the Betting Favorite?\n\n\n\nML\n\n\nSports\n\n\nPython\n\n\n\nPredicting UFC fight winners from past stats, and comparing the models with the betting odds.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSolarSPELL: Survey Data Pipeline and Analysis\n\n\n\nETL\n\n\nPython\n\n\nSQL\n\n\n\nCleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCapstone: Can News and Reddit Predict Stocks?\n\n\n\nML\n\n\nTime-Series\n\n\nPython\n\n\nWebscraping\n\n\nAPIs\n\n\n\nGroup project testing if news, Reddit posts and economic data can predict stock price changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\nF1: Predicting Podium Finishes\n\n\n\nEDA\n\n\nML\n\n\nSports\n\n\n\nTested if machine learning can predict the top 3, then found that a simple rule finds more podiums.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDiabetes: Which Health Measures Matter Most?\n\n\n\nEDA\n\n\nML\n\n\nHealth\n\n\n\nCompared two models that predict diabetes, and corrected a scaling mistake that hid the top factor.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirbnb: What Does a Night in New York Cost?\n\n\n\nEDA\n\n\nTableau\n\n\nPython\n\n\n\nUsed Tableau and Python to compare 41,533 listings, and showed why the average price misleads.\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/solarspell.html",
     "href": "projects/solarspell.html",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
     "section": "",
-    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
+    "text": "SolarSPELL runs offline digital libraries for communities with little or no internet. Its survey results came from several countries in different formats, so they could not be compared until they were cleaned."
   },
   {
     "objectID": "projects/solarspell.html#problem",
     "href": "projects/solarspell.html#problem",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
     "section": "",
-    "text": "SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis."
+    "text": "SolarSPELL runs offline digital libraries for communities with little or no internet. Its survey results came from several countries in different formats, so they could not be compared until they were cleaned."
   },
   {
     "objectID": "projects/solarspell.html#data",
     "href": "projects/solarspell.html#data",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
     "section": "Data",
-    "text": "Data\nCollected responses from multiple countries with varying schemas and encodings."
+    "text": "Data\nSurvey responses from several countries, plus search records from the libraries themselves."
   },
   {
     "objectID": "projects/solarspell.html#approach",
     "href": "projects/solarspell.html#approach",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
     "section": "Approach",
-    "text": "Approach\n\nNormalized column names and coded categorical values\nLoaded cleaned tables into MySQL using SQLAlchemy\nProduced summary dashboards to explore regional trends\nUsed Python and the OpenAI API to tag written answers with a sentiment score and theme"
+    "text": "Approach\n\nStandardized column names and categories across countries\nLoaded the clean tables into MySQL with SQLAlchemy\nUsed Python and the OpenAI API to give each written answer a theme and a sentiment score\nBuilt summary dashboards in Tableau"
   },
   {
     "objectID": "projects/solarspell.html#results",
     "href": "projects/solarspell.html#results",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
     "section": "Results",
-    "text": "Results\nBuilt a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.\nAlso automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country."
+    "text": "Results\n\nA reusable script now loads cleaned survey data into MySQL and feeds the Tableau dashboards.\nTagging 261 written answers took about 4 minutes. By hand, it took about 1 hour per country."
   },
   {
-    "objectID": "projects/solarspell.html#visuals",
-    "href": "projects/solarspell.html#visuals",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Visuals",
-    "text": "Visuals"
+    "objectID": "projects/solarspell.html#what-people-searched-for-in-lesotho",
+    "href": "projects/solarspell.html#what-people-searched-for-in-lesotho",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
+    "section": "What People Searched For in Lesotho",
+    "text": "What People Searched For in Lesotho\n\n\n\nHealth-related searches on SolarSPELL libraries. Cholera had 934 searches, about 10 times more than the next term, “disease” (94)."
   },
   {
-    "objectID": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
-    "href": "projects/solarspell.html#sentiment-analysis-results-of-all-free-text-responses-from-a-survey",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Sentiment Analysis results of all free-text responses from a Survey",
-    "text": "Sentiment Analysis results of all free-text responses from a Survey\n\n\n\nThis was collected through ChatGPT’s API. All qualitative and free-text responses were collected and given a summary(theme) and sentiment score"
+    "objectID": "projects/solarspell.html#farmers-who-used-the-library-and-farmers-who-did-not",
+    "href": "projects/solarspell.html#farmers-who-used-the-library-and-farmers-who-did-not",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
+    "section": "Farmers Who Used the Library and Farmers Who Did Not",
+    "text": "Farmers Who Used the Library and Farmers Who Did Not\nIn a survey of farmers in Rwanda, SolarSPELL users did better on every measure below.\n\n\n\n\n\n\n\n\nMeasure\nUsers\nNon-users\n\n\n\n\nMedian maize yield, Conservation Agriculture plots (kg/are)\n49.15\n45.00\n\n\nMedian maize yield, standard plots (kg/are)\n38.00\n30.46\n\n\nFarmers who trained others\n82%\n77%\n\n\nAverage number of people trained\n103\n42\n\n\n\nThis compares two groups and does not prove that the library caused the difference. Farmers who chose to use it may already have been more active. The last row is an average, so a few very active trainers could pull it up.\n\n\n\nMaize yield on Conservation Agriculture plots. The two groups overlap a lot, but the typical user has a slightly higher yield.\n\n\n\n\n\nMaize yield on standard practice plots. The gap between typical farmers is larger here."
   },
   {
-    "objectID": "projects/solarspell.html#top-themes-from-open-ended-responses",
-    "href": "projects/solarspell.html#top-themes-from-open-ended-responses",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Top Themes from Open-Ended Responses",
-    "text": "Top Themes from Open-Ended Responses\n\n\n\nBar chart of the five most common themes explaining usefulness. “Resource availability” dominates, followed by affordability of technology, cost of books, cost of educational resources, and variety of tools."
-  },
-  {
-    "objectID": "projects/solarspell.html#health-related-searches-in-lesotho",
-    "href": "projects/solarspell.html#health-related-searches-in-lesotho",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Health-Related Searches in Lesotho",
-    "text": "Health-Related Searches in Lesotho\n\n\n\nHorizontal bar chart of search terms matched on SolarSPELL devices. “Cholera” overwhelms other topics (≈934 queries), ahead of generic “disease” (~94), “heart” (~47), “ill” (~41), “diabetes” (~36), and “hand washing” (~34), indicating content demand and potential outreach priorities."
-  },
-  {
-    "objectID": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
-    "href": "projects/solarspell.html#ca-plots-productivity-lift-for-users",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "CA Plots: Productivity Lift for Users",
-    "text": "CA Plots: Productivity Lift for Users\n\n\n\nSlide showing boxplots for Conservation Agriculture (CA) plots. SolarSPELL users have higher and more consistent yields, with median productivity ~49.15 Kg/Are vs ~45.00 Kg/Are for non-users."
-  },
-  {
-    "objectID": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
-    "href": "projects/solarspell.html#sp-plots-consistent-gains-across-methods",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "SP Plots: Consistent Gains Across Methods",
-    "text": "SP Plots: Consistent Gains Across Methods\n\n\n\nStandard Practice (SP) plots show the same pattern: users’ median productivity ~38.00 Kg/Are vs ~30.46 Kg/Are for non-users. The note highlights similar gains observed for other crops grown with CA, reinforcing broad utility."
-  },
-  {
-    "objectID": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
-    "href": "projects/solarspell.html#knowledge-sharing-more-farmers-training-others",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Knowledge Sharing: More Farmers Training Others",
-    "text": "Knowledge Sharing: More Farmers Training Others\n\n\n\nSimple bar chart comparing the share of farmers who trained peers. SolarSPELL users are more likely to teach others—~82% vs ~77% among non-users—underscoring community diffusion effects."
-  },
-  {
-    "objectID": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
-    "href": "projects/solarspell.html#the-wow-stat-amplified-community-impact",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "The “Wow” Stat: Amplified Community Impact",
-    "text": "The “Wow” Stat: Amplified Community Impact\n\n\n\nUsers train far more people on average (≈103 individuals per farmer) than non-users (≈42). The slide frames this as ROI and scalability: each user becomes a local knowledge hub."
-  },
-  {
-    "objectID": "projects/solarspell.html#implications-next-steps",
-    "href": "projects/solarspell.html#implications-next-steps",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Implications & Next Steps",
-    "text": "Implications & Next Steps\n\n\n\nSummary slide: (1) Proven model—evidence of better agricultural outcomes; (2) Leadership—users become educators, enabling sustainable development; (3) Expansion—strong case to target women coffee farmers to reduce gender gaps in access to information."
-  },
-  {
-    "objectID": "projects/solarspell.html#repo-live",
-    "href": "projects/solarspell.html#repo-live",
-    "title": "SolarSPELL: Survey ETL + MySQL + Analysis",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nThe code for this project is not public."
+    "objectID": "projects/solarspell.html#code",
+    "href": "projects/solarspell.html#code",
+    "title": "SolarSPELL: Survey Data Pipeline and Analysis",
+    "section": "Code",
+    "text": "Code\nThe code for this project is not public."
   },
   {
     "objectID": "projects/diabetes.html",
     "href": "projects/diabetes.html",
-    "title": "Diabetes: EDA & Modeling",
+    "title": "Diabetes: Which Health Measures Matter Most?",
     "section": "",
-    "text": "Investigated factors associated with diabetes progression to inform preventative care."
+    "text": "Can basic health measurements show who is likely to have diabetes?"
   },
   {
     "objectID": "projects/diabetes.html#problem",
     "href": "projects/diabetes.html#problem",
-    "title": "Diabetes: EDA & Modeling",
+    "title": "Diabetes: Which Health Measures Matter Most?",
     "section": "",
-    "text": "Investigated factors associated with diabetes progression to inform preventative care."
+    "text": "Can basic health measurements show who is likely to have diabetes?"
   },
   {
     "objectID": "projects/diabetes.html#data",
     "href": "projects/diabetes.html#data",
-    "title": "Diabetes: EDA & Modeling",
+    "title": "Diabetes: Which Health Measures Matter Most?",
     "section": "Data",
-    "text": "Data\nUsed the publicly available dataset of patient measurements from the UCI repository."
+    "text": "Data\nThe Pima Indians Diabetes dataset: 768 women, 35% of whom have diabetes."
   },
   {
     "objectID": "projects/diabetes.html#approach",
     "href": "projects/diabetes.html#approach",
-    "title": "Diabetes: EDA & Modeling",
+    "title": "Diabetes: Which Health Measures Matter Most?",
     "section": "Approach",
-    "text": "Approach\n\nCleaned outliers and imputed missing values\nVisualized relationships among clinical variables\nTrained a logistic regression and a neural network"
+    "text": "Approach\n\nFound zeros that really meant “missing”, such as a BMI of 0, and filled them in\nLooked at how each measure relates to diabetes\nCompared logistic regression with a neural network"
   },
   {
     "objectID": "projects/diabetes.html#results",
     "href": "projects/diabetes.html#results",
-    "title": "Diabetes: EDA & Modeling",
+    "title": "Diabetes: Which Health Measures Matter Most?",
     "section": "Results",
-    "text": "Results\nLogistic regression did best, with 77% accuracy against 68% for the neural network. It still missed about a third of the people with diabetes, so it is not ready for real use. Family history (Diabetes Pedigree Function) and BMI carried the most weight."
+    "text": "Results\n\nLogistic regression did best, with 77% accuracy against 68% for the neural network. Always saying “no diabetes” would get 64%.\nIt still missed about a third of the people with diabetes, so it is not ready for real use.\nGlucose mattered most, followed by BMI and age."
   },
   {
-    "objectID": "projects/diabetes.html#pair-plot-of-features",
-    "href": "projects/diabetes.html#pair-plot-of-features",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Pair Plot of Features",
-    "text": "Pair Plot of Features\n\n\n\nPairwise relationships between key health features (glucose, BMI, age, etc.) with diabetes outcome. Highlights clusters and potential separability between classes."
+    "objectID": "projects/diabetes.html#what-i-corrected",
+    "href": "projects/diabetes.html#what-i-corrected",
+    "title": "Diabetes: Which Health Measures Matter Most?",
+    "section": "What I Corrected",
+    "text": "What I Corrected\nMy first version said family history mattered most. That was wrong. The columns were on different scales, so their weights could not be compared. After putting everything on the same scale, glucose came out on top and family history dropped to fifth.\n\n\n\nModel weights after scaling. DiabetesPedigreeFunction is the family history score."
   },
   {
-    "objectID": "projects/diabetes.html#feature-distributions-by-outcome",
-    "href": "projects/diabetes.html#feature-distributions-by-outcome",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Feature Distributions by Outcome",
-    "text": "Feature Distributions by Outcome\n\n\n\nDistribution of each feature split by diabetes diagnosis. Shows clear separation for glucose and BMI between positive and negative cases."
+    "objectID": "projects/diabetes.html#model-comparison",
+    "href": "projects/diabetes.html#model-comparison",
+    "title": "Diabetes: Which Health Measures Matter Most?",
+    "section": "Model Comparison",
+    "text": "Model Comparison\n\n\n\nScores on the 154 people held out for testing. Recall is the share of people with diabetes that the model found."
   },
   {
-    "objectID": "projects/diabetes.html#correlation-heatmap",
-    "href": "projects/diabetes.html#correlation-heatmap",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Correlation Heatmap",
-    "text": "Correlation Heatmap\n\n\n\nCorrelation matrix of all features with outcome. Glucose and BMI show the strongest relationships with diabetes."
+    "objectID": "projects/diabetes.html#how-the-measures-relate",
+    "href": "projects/diabetes.html#how-the-measures-relate",
+    "title": "Diabetes: Which Health Measures Matter Most?",
+    "section": "How the Measures Relate",
+    "text": "How the Measures Relate\n\n\n\nCorrelation between each measure and diabetes (bottom row). Glucose (0.49) and BMI (0.31) have the strongest links.\n\n\n\n\n\nNumber of people with and without diabetes by BMI group, age group and number of pregnancies."
   },
   {
-    "objectID": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
-    "href": "projects/diabetes.html#outcome-by-bmi-age-and-pregnancy-risk",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Outcome by BMI, Age, and Pregnancy Risk",
-    "text": "Outcome by BMI, Age, and Pregnancy Risk\n\n\n\nGrouped analysis of diabetes outcome by BMI category, age group, and pregnancy risk. Obesity and higher pregnancy counts correlate with greater diabetes prevalence."
-  },
-  {
-    "objectID": "projects/diabetes.html#model-performance-comparison",
-    "href": "projects/diabetes.html#model-performance-comparison",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Model Performance Comparison",
-    "text": "Model Performance Comparison\n\n\n\nComparison of Logistic Regression vs Neural Network models. Logistic Regression provides balanced performance, while Neural Network struggles with recall and F1-score."
-  },
-  {
-    "objectID": "projects/diabetes.html#logistic-regression-feature-importance",
-    "href": "projects/diabetes.html#logistic-regression-feature-importance",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Logistic Regression Feature Importance",
-    "text": "Logistic Regression Feature Importance\n\n\n\nFeature importance from logistic regression coefficients. Diabetes Pedigree Function and BMI emerge as top predictors."
-  },
-  {
-    "objectID": "projects/diabetes.html#neural-network-feature-importance",
-    "href": "projects/diabetes.html#neural-network-feature-importance",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Neural Network Feature Importance",
-    "text": "Neural Network Feature Importance\n\n\n\nNeural network feature importance analysis. BMI, pregnancies, and glucose are the dominant drivers of prediction."
-  },
-  {
-    "objectID": "projects/diabetes.html#repo-live",
-    "href": "projects/diabetes.html#repo-live",
-    "title": "Diabetes: EDA & Modeling",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DiabetesML"
+    "objectID": "projects/diabetes.html#code",
+    "href": "projects/diabetes.html#code",
+    "title": "Diabetes: Which Health Measures Matter Most?",
+    "section": "Code",
+    "text": "Code\nhttps://github.com/ManuelBagasina/DiabetesML"
   },
   {
     "objectID": "projects/airbnb.html",
     "href": "projects/airbnb.html",
-    "title": "Airbnb Market Analysis",
+    "title": "Airbnb: What Does a Night in New York Cost?",
     "section": "",
-    "text": "This analysis examines trends in Airbnb data to uncover insights about pricing and room types."
+    "text": "How do Airbnb prices and room types differ across New York City?"
   },
   {
-    "objectID": "projects/airbnb.html#rentals-by-borough-room-type",
-    "href": "projects/airbnb.html#rentals-by-borough-room-type",
-    "title": "Airbnb Market Analysis",
-    "section": "Rentals by Borough & Room Type",
-    "text": "Rentals by Borough & Room Type\n\n\n\nDistribution of total rentals across NYC boroughs, broken down by room type. Manhattan dominates, with a mix of private rooms and entire homes."
+    "objectID": "projects/airbnb.html#problem",
+    "href": "projects/airbnb.html#problem",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "",
+    "text": "How do Airbnb prices and room types differ across New York City?"
   },
   {
-    "objectID": "projects/airbnb.html#average-price-by-borough",
-    "href": "projects/airbnb.html#average-price-by-borough",
-    "title": "Airbnb Market Analysis",
-    "section": "Average Price by Borough",
-    "text": "Average Price by Borough\n\n\n\nComparison of average nightly prices across boroughs. Manhattan is the most expensive by far, while the Bronx offers the most affordable stays."
+    "objectID": "projects/airbnb.html#data",
+    "href": "projects/airbnb.html#data",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Data",
+    "text": "Data\n41,533 New York City listings from December 2022."
   },
   {
-    "objectID": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
-    "href": "projects/airbnb.html#spatial-price-distribution-manhattan-focus",
-    "title": "Airbnb Market Analysis",
-    "section": "Spatial Price Distribution (Manhattan Focus)",
-    "text": "Spatial Price Distribution (Manhattan Focus)\n\n\n\nMap of average rental prices in Manhattan. Properties closer to Central Park and key attractions trend higher, while areas like Hell’s Kitchen are relatively cheaper."
+    "objectID": "projects/airbnb.html#approach",
+    "href": "projects/airbnb.html#approach",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Approach",
+    "text": "Approach\n\nExplored the listings in Tableau\nRedid the price and host charts in Python after finding that the averages were misleading"
   },
   {
-    "objectID": "projects/airbnb.html#growth-of-unique-hosts-over-time",
-    "href": "projects/airbnb.html#growth-of-unique-hosts-over-time",
-    "title": "Airbnb Market Analysis",
-    "section": "Growth of Unique Hosts Over Time",
-    "text": "Growth of Unique Hosts Over Time\n\n\n\nNumber of new Airbnb hosts entering the NYC market each year. Peak host growth occurred in 2015, followed by a decline due to market saturation and regulation."
+    "objectID": "projects/airbnb.html#results",
+    "href": "projects/airbnb.html#results",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Results",
+    "text": "Results\n\nA typical Manhattan listing costs $175 a night, not $302. The average is much higher because of a few extreme prices, up to $19,750.\nThe Bronx and Queens are the cheapest, at about $90 for a typical listing.\nManhattan and Brooklyn have about 80% of all listings."
   },
   {
-    "objectID": "projects/airbnb.html#repo-live",
-    "href": "projects/airbnb.html#repo-live",
-    "title": "Airbnb Market Analysis",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/AnalysisWorks"
+    "objectID": "projects/airbnb.html#typical-and-average-prices",
+    "href": "projects/airbnb.html#typical-and-average-prices",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Typical and Average Prices",
+    "text": "Typical and Average Prices\n\n\n\nHalf of all listings cost less than the median, so it is a better guide to what a guest would pay."
+  },
+  {
+    "objectID": "projects/airbnb.html#most-expensive-manhattan-neighborhoods",
+    "href": "projects/airbnb.html#most-expensive-manhattan-neighborhoods",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Most Expensive Manhattan Neighborhoods",
+    "text": "Most Expensive Manhattan Neighborhoods\n\n\n\nThe Theater District has the highest typical price, at $421 a night."
+  },
+  {
+    "objectID": "projects/airbnb.html#room-types-by-borough",
+    "href": "projects/airbnb.html#room-types-by-borough",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Room Types by Borough",
+    "text": "Room Types by Borough\n\n\n\nEntire homes are the most common type in Manhattan and Brooklyn. Private rooms lead in Queens and the Bronx. Made in Tableau."
+  },
+  {
+    "objectID": "projects/airbnb.html#when-hosts-joined",
+    "href": "projects/airbnb.html#when-hosts-joined",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "When Hosts Joined",
+    "text": "When Hosts Joined\n\n\n\nMore of these hosts joined in 2015 than in any other year. This only counts hosts who still had a listing in December 2022, so it does not show everyone who ever joined."
+  },
+  {
+    "objectID": "projects/airbnb.html#code",
+    "href": "projects/airbnb.html#code",
+    "title": "Airbnb: What Does a Night in New York Cost?",
+    "section": "Code",
+    "text": "Code\nhttps://github.com/ManuelBagasina/AnalysisWorks"
   },
   {
     "objectID": "notes/survey-cleaning.html",
@@ -256,7 +207,7 @@
     "href": "index.html",
     "title": "Hi, I’m Manuelito",
     "section": "",
-    "text": "I turn messy data into clear answers — with Python, SQL, and Tableau.\nExplore Projects »\nData Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running."
+    "text": "I turn messy data into clear answers with Python, SQL and Tableau.\nSee my projects\nI’m a data analyst who works in Python, SQL and Tableau. I studied Data Science at Arizona State University and graduated magna cum laude in 2025.\nMy projects range from cleaning survey data for a nonprofit to testing whether fight stats can beat the betting odds. I like checking results against a simple baseline and being clear about what the data can and can’t show.\nOutside of work I enjoy history, boxing, hiking, weightlifting and running."
   },
   {
     "objectID": "index.html#projects",
@@ -270,7 +221,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Data Analyst with hands-on experience in Python, SQL, and Tableau, adept at transforming raw data into clear, actionable business insights. Proven ability to build efficient ETL pipelines, develop interactive dashboards, and apply statistical analysis to identify trends. Delivers data-driven recommendations that improve stakeholder decision-making and drive business outcomes.\nOutside of work I enjoy learning about history, boxing, hiking, weightlifting, and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
+    "text": "I’m a data analyst who works in Python, SQL and Tableau. I studied Data Science at Arizona State University and graduated magna cum laude in 2025.\nMy projects range from cleaning survey data for a nonprofit to testing whether fight stats can beat the betting odds. I like checking results against a simple baseline and being clear about what the data can and can’t show.\nOutside of work I enjoy history, boxing, hiking, weightlifting and running.\n\nGitHub: https://github.com/ManuelBagasina\nEmail: manuelito.bagasina3@gmail.com\nLinkedIn: https://www.linkedin.com/in/manuelito-bagasina/"
   },
   {
     "objectID": "notes/quarto-pages.html",
@@ -305,14 +256,14 @@
     "href": "projects/capstone.html#data",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Data",
-    "text": "Data\nCombined stock prices, company financials, economic data, and news and Reddit sentiment. We used web scraping and APIs to gather these."
+    "text": "Data\nStock prices, company financials, economic data, and news and Reddit sentiment, collected with web scraping and APIs."
   },
   {
     "objectID": "projects/capstone.html#approach",
     "href": "projects/capstone.html#approach",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Approach",
-    "text": "Approach\n\nCleaned and merged time-series\nExplored patterns and seasonality\nTrained Random Forest, LightGBM, XGBoost, LSTM, and TFT models"
+    "text": "Approach\n\nCleaned the sources and merged them into one timeline\nChecked which features moved with price changes 1 day, 1 week, 1 month and 1 year ahead\nTrained Random Forest, LightGBM, XGBoost, LSTM and TFT models"
   },
   {
     "objectID": "projects/capstone.html#results",
@@ -322,74 +273,25 @@
     "text": "Results\nNone of the models predicted price changes well, and 1 month and 1 year ahead were the hardest."
   },
   {
-    "objectID": "projects/capstone.html#top-correlations-by-horizon",
-    "href": "projects/capstone.html#top-correlations-by-horizon",
+    "objectID": "projects/capstone.html#which-features-moved-with-price-changes",
+    "href": "projects/capstone.html#which-features-moved-with-price-changes",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "Top Correlations by Horizon",
-    "text": "Top Correlations by Horizon\n\n\n\nTop 10 features correlated with returns at 1‑day/1‑week/1‑month/1‑year. Short‑term is sentiment‑heavy (news/Reddit, PPI), while longer horizons shift to macro fundamentals (housing starts, retail sales, PCE, GDP)."
+    "section": "Which Features Moved With Price Changes?",
+    "text": "Which Features Moved With Price Changes?\n\n\n\nThe 10 strongest links for each time frame. For 1 day ahead, the strongest was positive news at about 0.11, which is weak. The 1-year links look stronger, but prices and economic data both follow long trends, so that alone does not mean one predicts the other."
   },
   {
-    "objectID": "projects/capstone.html#day-ma-price-vs-positive-news-sentiment",
-    "href": "projects/capstone.html#day-ma-price-vs-positive-news-sentiment",
+    "objectID": "projects/capstone.html#predicted-and-actual-changes",
+    "href": "projects/capstone.html#predicted-and-actual-changes",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "30‑Day MA: Price vs Positive News Sentiment",
-    "text": "30‑Day MA: Price vs Positive News Sentiment\n\n\n\nMSFT closing price plotted against positive‑news sentiment . Broad co‑movement shows optimism tends to align with price uptrends."
+    "section": "Predicted and Actual Changes",
+    "text": "Predicted and Actual Changes\n\n\n\nMicrosoft, 1 day ahead, Random Forest. The predictions (orange) stay in a narrow range and miss the largest moves.\n\n\n\n\n\nMicrosoft, 1 week ahead, Random Forest. The misses are larger over a longer time frame."
   },
   {
-    "objectID": "projects/capstone.html#high-positive-sentiment-events-on-price",
-    "href": "projects/capstone.html#high-positive-sentiment-events-on-price",
+    "objectID": "projects/capstone.html#code",
+    "href": "projects/capstone.html#code",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "High Positive Sentiment Events on Price",
-    "text": "High Positive Sentiment Events on Price\n\n\n\nRed markers flag dates with unusually high positive sentiment overlaid on price."
-  },
-  {
-    "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-random-forest",
-    "href": "projects/capstone.html#day-ahead-actual-vs-predicted-random-forest",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Day Ahead: Actual vs Predicted (Random Forest)",
-    "text": "1‑Day Ahead: Actual vs Predicted (Random Forest)\n\n\n\nRF predictions (orange) versus actual 1‑day returns. Captures direction reasonably but smooths away extreme spikes."
-  },
-  {
-    "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-lightgbm",
-    "href": "projects/capstone.html#day-ahead-actual-vs-predicted-lightgbm",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Day Ahead: Actual vs Predicted (LightGBM)",
-    "text": "1‑Day Ahead: Actual vs Predicted (LightGBM)\n\n\n\nLGBM 1‑day forecasts. Smoother than actuals; tracks trend changes with modest lag and underestimates large moves."
-  },
-  {
-    "objectID": "projects/capstone.html#day-ahead-actual-vs-predicted-xgboost",
-    "href": "projects/capstone.html#day-ahead-actual-vs-predicted-xgboost",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Day Ahead: Actual vs Predicted (XGBoost)",
-    "text": "1‑Day Ahead: Actual vs Predicted (XGBoost)\n\n\n\nXGB 1‑day forecasts. Similar bias toward conservative magnitudes, with stable tracking of mean‑reverting behavior."
-  },
-  {
-    "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-random-forest",
-    "href": "projects/capstone.html#week-ahead-actual-vs-predicted-random-forest",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Week Ahead: Actual vs Predicted (Random Forest)",
-    "text": "1‑Week Ahead: Actual vs Predicted (Random Forest)\n\n\n\nRF 1‑week horizon. Directional fit remains, but volatility amplification at this horizon widens miss on extremes."
-  },
-  {
-    "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-lightgbm",
-    "href": "projects/capstone.html#week-ahead-actual-vs-predicted-lightgbm",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Week Ahead: Actual vs Predicted (LightGBM)",
-    "text": "1‑Week Ahead: Actual vs Predicted (LightGBM)\n\n\n\nLGBM 1‑week forecasts. Predictions stay close to zero and change slowly, good at trend, weak on amplitude."
-  },
-  {
-    "objectID": "projects/capstone.html#week-ahead-actual-vs-predicted-xgboost",
-    "href": "projects/capstone.html#week-ahead-actual-vs-predicted-xgboost",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "1‑Week Ahead: Actual vs Predicted (XGBoost)",
-    "text": "1‑Week Ahead: Actual vs Predicted (XGBoost)\n\n\n\nXGB 1‑week horizon. Best smoothness among the three but still underestimates sharp drops/spikes typical of weekly returns."
-  },
-  {
-    "objectID": "projects/capstone.html#repo-live",
-    "href": "projects/capstone.html#repo-live",
-    "title": "Capstone: Can News and Reddit Predict Stocks?",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/DATCapstone"
+    "section": "Code",
+    "text": "Code\nhttps://github.com/ManuelBagasina/DATCapstone"
   },
   {
     "objectID": "projects/f1.html",
@@ -417,63 +319,35 @@
     "href": "projects/f1.html#approach",
     "title": "F1: Predicting Podium Finishes",
     "section": "Approach",
-    "text": "Approach\n\nMerged race, driver and team results\nExplored podiums by driver, team and starting position\nCompared logistic regression, KNN and random forest"
+    "text": "Approach\n\nMerged race, driver and team results\nCompared logistic regression, KNN and random forest\nWent back in 2026 and tested the models against simple rules"
   },
   {
     "objectID": "projects/f1.html#results",
     "href": "projects/f1.html#results",
     "title": "F1: Predicting Podium Finishes",
     "section": "Results",
-    "text": "Results\nStarting position was the strongest predictor. KNN and random forest were right about 88% of the time, but always guessing “no podium” also gets about 88%. Random forest caught about a third of the actual podiums, so there is room to improve."
+    "text": "Results\nA simple rule found more podiums than the models. Picking the top 3 starters is about as accurate as the random forest, but it finds far more of the actual podiums.\n\n\n\nMethod\nAccuracy\nPodiums found\n\n\n\n\nAlways say “no podium”\n87%\n0%\n\n\nRandom forest\n89%\n31%\n\n\nRandom forest without lap speed\n89%\n42%\n\n\nPick the top 3 starters\n89%\n58%\n\n\n\n\nAccuracy is misleading here. Most drivers miss the podium, so always saying “no” is already right 87% of the time.\nFastest lap speed was a poor feature. It is only known after the race, and it is missing for 70% of results. The model did better without it.\nThe rule also won in five other random splits of the data, finding 52% to 59% of podiums against 38% to 40% for the random forest.\n\n\n\n\nShare of actual podium finishes that each method found."
   },
   {
-    "objectID": "projects/f1.html#visuals",
-    "href": "projects/f1.html#visuals",
+    "objectID": "projects/f1.html#starting-position-matters-most",
+    "href": "projects/f1.html#starting-position-matters-most",
     "title": "F1: Predicting Podium Finishes",
-    "section": "Visuals",
-    "text": "Visuals"
+    "section": "Starting Position Matters Most",
+    "text": "Starting Position Matters Most\n\n\n\nHow much each feature helped the original random forest. Starting position (grid) is far ahead of fastest lap speed and round."
   },
   {
-    "objectID": "projects/f1.html#top-10-drivers-by-podium-finishes",
-    "href": "projects/f1.html#top-10-drivers-by-podium-finishes",
+    "objectID": "projects/f1.html#podiums-by-driver-and-team",
+    "href": "projects/f1.html#podiums-by-driver-and-team",
     "title": "F1: Predicting Podium Finishes",
-    "section": "Top 10 Drivers by Podium Finishes",
-    "text": "Top 10 Drivers by Podium Finishes\n\n\n\nBar chart of F1 drivers with the most podiums. Lewis Hamilton leads by a wide margin, followed by Michael Schumacher and Sebastian Vettel."
+    "section": "Podiums by Driver and Team",
+    "text": "Podiums by Driver and Team\n\n\n\nLewis Hamilton leads with 199 podiums, followed by Michael Schumacher (155) and Sebastian Vettel (122).\n\n\n\n\n\nFerrari leads with 829 podiums, followed by McLaren (496) and Williams (314)."
   },
   {
-    "objectID": "projects/f1.html#feature-importance-random-forest",
-    "href": "projects/f1.html#feature-importance-random-forest",
+    "objectID": "projects/f1.html#code",
+    "href": "projects/f1.html#code",
     "title": "F1: Predicting Podium Finishes",
-    "section": "Feature Importance (Random Forest)",
-    "text": "Feature Importance (Random Forest)\n\n\n\nPermutation importance for predicting race outcomes. Starting grid position dominates as the key predictor, ahead of fastest lap speed and round number."
-  },
-  {
-    "objectID": "projects/f1.html#correlation-heatmap-of-key-features",
-    "href": "projects/f1.html#correlation-heatmap-of-key-features",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Correlation Heatmap of Key Features",
-    "text": "Correlation Heatmap of Key Features\n\n\n\nHeatmap of relationships among grid, finishing position, laps, points, and podium_finish. Strong positive correlation between points and podiums is evident."
-  },
-  {
-    "objectID": "projects/f1.html#top-10-constructors-by-podium-finishes",
-    "href": "projects/f1.html#top-10-constructors-by-podium-finishes",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Top 10 Constructors by Podium Finishes",
-    "text": "Top 10 Constructors by Podium Finishes\n\n\n\nFerrari leads all constructors in podiums, followed by McLaren and Williams—highlighting historical dominance."
-  },
-  {
-    "objectID": "projects/f1.html#performance-of-top-5-drivers-over-time",
-    "href": "projects/f1.html#performance-of-top-5-drivers-over-time",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Performance of Top 5 Drivers Over Time",
-    "text": "Performance of Top 5 Drivers Over Time\n\n\n\nTrends in points for Hamilton, Vettel, Verstappen, Alonso, and Räikkönen; shows eras of dominance and Verstappen’s rise."
-  },
-  {
-    "objectID": "projects/f1.html#repo-live",
-    "href": "projects/f1.html#repo-live",
-    "title": "F1: Predicting Podium Finishes",
-    "section": "Repo / Live",
-    "text": "Repo / Live\n\nCode: https://github.com/ManuelBagasina/F1"
+    "section": "Code",
+    "text": "Code\nhttps://github.com/ManuelBagasina/F1"
   },
   {
     "objectID": "projects/ufc.html",
