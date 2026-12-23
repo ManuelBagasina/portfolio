@@ -1,0 +1,40 @@
+---
+title: "UFC: Can Stats Beat the Betting Favorite?"
+description: "Predicting UFC fight winners from past stats, and comparing the models with the betting odds."
+categories: [ML, Sports, Python]
+image: /images/ufc-4.png
+image-alt: "Bar chart comparing model accuracy with picking the favorite."
+---
+
+## Problem
+Can a fighter's past stats predict who wins their next fight? This follows up on my 2023 project, which asked if it is better to be a striker or a grappler.
+
+## Data
+6,743 UFC fights from February 2013 to October 2026, with fight stats and betting odds, from [UFC Data by Noah Bair](https://github.com/nlbair/ufc-data) (CC BY 4.0).
+
+## Approach
+- Calculated each fighter's stats using only their earlier fights
+- Trained on fights from 2015 to 2023 and tested on 2024 onwards
+- Compared logistic regression, random forest and gradient boosting with picking the favorite
+
+## Results
+Stats alone picked the winner about 64% of the time. The betting favorite won 71% of the time, so stats did not beat the odds. Grapplers won 57% of their fights against strikers.
+
+## Model Accuracy
+
+![Accuracy on 984 fights from 2024 onwards. Picking the favorite is the bar to beat.](../images/ufc-4.png)
+
+## Striker or Grappler?
+
+![Win rate when a grappler fights a striker, across 423 fights. The black lines show the likely range.](../images/ufc-2.png)
+
+## Which Stats Separate Winners?
+
+![How often the fighter with the higher number wins. Older fighters lose more often.](../images/ufc-1.png)
+
+## How Good Are the Odds?
+
+![Favorites win about as often as the odds say they should.](../images/ufc-3.png)
+
+## Repo / Live
+- Code: <https://github.com/ManuelBagasina/ufc-fight-predictor>
