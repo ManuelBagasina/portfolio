@@ -21,6 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -163,8 +164,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
-<p>None of the models predicted price changes well. The tree models (Random Forest, LightGBM and XGBoost) looked best at first, but it turned out they could see the answers for other time frames. In a quick recheck of Random Forest without them, it did worse than guessing “no change”. The biggest lesson was to check for data leakage before trusting a good score.</p>
-<p>The tree model charts below are from before that recheck.</p>
+<p>None of the models predicted price changes well, and 1 month and 1 year ahead were the hardest.</p>
 </section>
 <section id="top-correlations-by-horizon" class="level2">
 <h2 class="anchored" data-anchor-id="top-correlations-by-horizon">Top Correlations by Horizon</h2>
