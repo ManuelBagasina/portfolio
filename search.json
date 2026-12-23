@@ -123,7 +123,7 @@
     "href": "projects/capstone.html#results",
     "title": "Capstone: Can News and Reddit Predict Stocks?",
     "section": "Results",
-    "text": "Results\nNone of the models predicted price changes well. The tree models (Random Forest, LightGBM and XGBoost) looked best at first, but it turned out they could see the answers for other time frames. In a quick recheck of Random Forest without them, it did worse than guessing “no change”. The biggest lesson was to check for data leakage before trusting a good score.\nThe tree model charts below are from before that recheck."
+    "text": "Results\nNone of the models predicted price changes well, and 1 month and 1 year ahead were the hardest."
   },
   {
     "objectID": "projects/capstone.html#top-correlations-by-horizon",
