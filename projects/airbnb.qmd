@@ -1,31 +1,42 @@
 ---
-title: "Airbnb Market Analysis"
-description: "Exploring price, availability, and room type in Airbnb listings in New York."
-categories: ["EDA", "Airbnb"]
-image: /images/airbnb-3.png
-image-alt: "Heatmap of Airbnb pricing based on location"
+title: "Airbnb: What Does a Night in New York Cost?"
+description: "Used Tableau and Python to compare 41,533 listings, and showed why the average price misleads."
+categories: [EDA, Tableau, Python]
+order: 6
+image: ../images/airbnb-map.jpg
+image-alt: "Map of Airbnb listings in Midtown Manhattan."
 ---
 
-This analysis examines trends in Airbnb data to uncover insights about pricing and room types.
+## Problem
+How do Airbnb prices and room types differ across New York City?
 
-## Rentals by Borough & Room Type
+## Data
+41,533 New York City listings from December 2022.
 
-![Distribution of total rentals across NYC boroughs, broken down by room type. Manhattan dominates, with a mix of private rooms and entire homes.](../images/airbnb-1.png){fig-cap="Rentals by Borough & Room Type."}
+## Approach
+- Explored the listings in Tableau
+- Redid the price and host charts in Python after finding that the averages were misleading
 
-## Average Price by Borough
+## Results
+- **A typical Manhattan listing costs $175 a night, not $302.** The average is much higher because of a few extreme prices, up to $19,750.
+- **The Bronx and Queens are the cheapest**, at about $90 for a typical listing.
+- **Manhattan and Brooklyn have about 80% of all listings.**
 
-![Comparison of average nightly prices across boroughs. Manhattan is the most expensive by far, while the Bronx offers the most affordable stays.](../images/airbnb-2.png){fig-cap="Average Price by Borough"}
+## Typical and Average Prices
 
-## Spatial Price Distribution (Manhattan Focus)
+![Half of all listings cost less than the median, so it is a better guide to what a guest would pay.](../images/airbnb-price.png)
 
-![Map of average rental prices in Manhattan. Properties closer to Central Park and key attractions trend higher, while areas like Hell’s Kitchen are relatively cheaper.](../images/airbnb-3.png){fig-cap="Spatial Price Distribution (Manhattan Focus)"}
+## Most Expensive Manhattan Neighborhoods
 
-## Growth of Unique Hosts Over Time
+![The Theater District has the highest typical price, at $421 a night.](../images/airbnb-neighborhoods.png)
 
-![Number of new Airbnb hosts entering the NYC market each year. Peak host growth occurred in 2015, followed by a decline due to market saturation and regulation.](../images/airbnb-4.png){fig-cap="Growth of Unique Hosts Over Time."}
+## Room Types by Borough
 
+![Entire homes are the most common type in Manhattan and Brooklyn. Private rooms lead in Queens and the Bronx. Made in Tableau.](../images/airbnb-rooms.png)
 
-## Repo / Live
+## When Hosts Joined
 
-- Code: <https://github.com/ManuelBagasina/AnalysisWorks>
+![More of these hosts joined in 2015 than in any other year. This only counts hosts who still had a listing in December 2022, so it does not show everyone who ever joined.](../images/airbnb-hosts.png)
 
+## Code
+<https://github.com/ManuelBagasina/AnalysisWorks>

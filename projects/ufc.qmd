@@ -2,7 +2,8 @@
 title: "UFC: Can Stats Beat the Betting Favorite?"
 description: "Predicting UFC fight winners from past stats, and comparing the models with the betting odds."
 categories: [ML, Sports, Python]
-image: /images/ufc-4.png
+order: 1
+image: ../images/ufc-4.png
 image-alt: "Bar chart comparing model accuracy with picking the favorite."
 ---
 

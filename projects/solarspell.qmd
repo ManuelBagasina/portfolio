@@ -1,62 +1,48 @@
 ---
-title: "SolarSPELL: Survey ETL + MySQL + Analysis"
-description: "Cleaned multi-country survey data, standardized schemas, and staged to MySQL for downstream analysis."
+title: "SolarSPELL: Survey Data Pipeline and Analysis"
+description: "Cleaned surveys from several countries, loaded them into MySQL, and used AI to tag written answers."
 categories: [ETL, Python, SQL]
-image: /images/solarspell1.png
-image-alt: "Sentiment results from survey responses."
+order: 2
+image: ../images/solarspell-searches.png
+image-alt: "Bar chart of health-related searches in Lesotho. Cholera leads by far."
 ---
 
 ## Problem
-SolarSPELL needed a reproducible pipeline to prepare field survey results for analysis.
+SolarSPELL runs offline digital libraries for communities with little or no internet. Its survey results came from several countries in different formats, so they could not be compared until they were cleaned.
 
 ## Data
-Collected responses from multiple countries with varying schemas and encodings.
+Survey responses from several countries, plus search records from the libraries themselves.
 
 ## Approach
-- Normalized column names and coded categorical values
-- Loaded cleaned tables into MySQL using SQLAlchemy
-- Produced summary dashboards to explore regional trends
-- Used Python and the OpenAI API to tag written answers with a sentiment score and theme
+- Standardized column names and categories across countries
+- Loaded the clean tables into MySQL with SQLAlchemy
+- Used Python and the OpenAI API to give each written answer a theme and a sentiment score
+- Built summary dashboards in Tableau
 
 ## Results
-Built a reusable script that loads cleaned survey data into MySQL and feeds Tableau dashboards.
+- A reusable script now loads cleaned survey data into MySQL and feeds the Tableau dashboards.
+- Tagging 261 written answers took about 4 minutes. By hand, it took about 1 hour per country.
 
-Also automated sentiment and theme tagging for open-ended survey answers. It handled 261 responses in about 4 minutes, while tagging by hand took about 1 hour per country.
+## What People Searched For in Lesotho
 
-## Visuals
+![Health-related searches on SolarSPELL libraries. Cholera had 934 searches, about 10 times more than the next term, "disease" (94).](../images/solarspell-searches.png)
 
+## Farmers Who Used the Library and Farmers Who Did Not
 
-## Sentiment Analysis results of all free-text responses from a Survey
+In a survey of farmers in Rwanda, SolarSPELL users did better on every measure below.
 
-![This was collected through ChatGPT's API. All qualitative and free-text responses were collected and given a summary(theme) and sentiment score](../images/solarspell1.png)
+| Measure | Users | Non-users |
+|---|---|---|
+| Median maize yield, Conservation Agriculture plots (kg/are) | 49.15 | 45.00 |
+| Median maize yield, standard plots (kg/are) | 38.00 | 30.46 |
+| Farmers who trained others | 82% | 77% |
+| Average number of people trained | 103 | 42 |
 
-## Top Themes from Open-Ended Responses
+This compares two groups and does not prove that the library caused the difference. Farmers who chose to use it may already have been more active. The last row is an average, so a few very active trainers could pull it up.
 
-![Bar chart of the five most common themes explaining usefulness. “Resource availability” dominates, followed by affordability of technology, cost of books, cost of educational resources, and variety of tools.](../images/solarspell2.png)
+![Maize yield on Conservation Agriculture plots. The two groups overlap a lot, but the typical user has a slightly higher yield.](../images/solarspell-ca.png)
 
-## Health-Related Searches in Lesotho
+![Maize yield on standard practice plots. The gap between typical farmers is larger here.](../images/solarspell-sp.png)
 
-![Horizontal bar chart of search terms matched on SolarSPELL devices. “Cholera” overwhelms other topics (≈934 queries), ahead of generic “disease” (~94), “heart” (~47), “ill” (~41), “diabetes” (~36), and “hand washing” (~34), indicating content demand and potential outreach priorities.](../images/solarspell3.png)
-
-## CA Plots: Productivity Lift for Users
-
-![Slide showing boxplots for Conservation Agriculture (CA) plots. SolarSPELL users have higher and more consistent yields, with median productivity ~49.15 Kg/Are vs ~45.00 Kg/Are for non-users.](../images/solarspell4.png)
-
-## SP Plots: Consistent Gains Across Methods
-
-![Standard Practice (SP) plots show the same pattern: users’ median productivity ~38.00 Kg/Are vs ~30.46 Kg/Are for non-users. The note highlights similar gains observed for other crops grown with CA, reinforcing broad utility.](../images/solarspell5.png)
-
-## Knowledge Sharing: More Farmers Training Others
-
-![Simple bar chart comparing the share of farmers who trained peers. SolarSPELL users are more likely to teach others—~82% vs ~77% among non-users—underscoring community diffusion effects.](../images/solarspell6.png)
-
-## The “Wow” Stat: Amplified Community Impact
-
-![Users train far more people on average (≈103 individuals per farmer) than non-users (≈42). The slide frames this as ROI and scalability: each user becomes a local knowledge hub.](../images/solarspell7.png)
-
-## Implications & Next Steps
-
-![Summary slide: (1) Proven model—evidence of better agricultural outcomes; (2) Leadership—users become educators, enabling sustainable development; (3) Expansion—strong case to target women coffee farmers to reduce gender gaps in access to information.](../images/solarspell8.png)
-
-## Repo / Live
-- The code for this project is not public.
+## Code
+The code for this project is not public.

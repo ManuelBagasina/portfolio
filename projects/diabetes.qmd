@@ -1,53 +1,42 @@
 ---
-title: "Diabetes: EDA & Modeling"
-description: "Exploratory analysis and baseline models on a diabetes dataset with emphasis on feature hygiene and class balance."
+title: "Diabetes: Which Health Measures Matter Most?"
+description: "Compared two models that predict diabetes, and corrected a scaling mistake that hid the top factor."
 categories: [EDA, ML, Health]
-image: /images/diabetes-1.png
-image-alt: "Pair plot of health features by diabetes outcome."
+order: 5
+image: ../images/diabetes-importance.png
+image-alt: "Bar chart of model weights. Glucose is the largest, followed by BMI."
 ---
 
 ## Problem
-Investigated factors associated with diabetes progression to inform preventative care.
+Can basic health measurements show who is likely to have diabetes?
 
 ## Data
-Used the publicly available dataset of patient measurements from the UCI repository.
+The Pima Indians Diabetes dataset: 768 women, 35% of whom have diabetes.
 
 ## Approach
-- Cleaned outliers and imputed missing values
-- Visualized relationships among clinical variables
-- Trained a logistic regression and a neural network
+- Found zeros that really meant "missing", such as a BMI of 0, and filled them in
+- Looked at how each measure relates to diabetes
+- Compared logistic regression with a neural network
 
 ## Results
-Logistic regression did best, with 77% accuracy against 68% for the neural network. It still missed about a third of the people with diabetes, so it is not ready for real use. Family history (Diabetes Pedigree Function) and BMI carried the most weight.
+- **Logistic regression did best**, with 77% accuracy against 68% for the neural network. Always saying "no diabetes" would get 64%.
+- **It still missed about a third of the people with diabetes**, so it is not ready for real use.
+- **Glucose mattered most**, followed by BMI and age.
 
+## What I Corrected
+My first version said family history mattered most. That was wrong. The columns were on different scales, so their weights could not be compared. After putting everything on the same scale, glucose came out on top and family history dropped to fifth.
 
-## Pair Plot of Features
+![Model weights after scaling. DiabetesPedigreeFunction is the family history score.](../images/diabetes-importance.png)
 
-![Pairwise relationships between key health features (glucose, BMI, age, etc.) with diabetes outcome. Highlights clusters and potential separability between classes.](../images/diabetes-1.png)
+## Model Comparison
 
-## Feature Distributions by Outcome
+![Scores on the 154 people held out for testing. Recall is the share of people with diabetes that the model found.](../images/diabetes-models.png)
 
-![Distribution of each feature split by diabetes diagnosis. Shows clear separation for glucose and BMI between positive and negative cases.](../images/diabetes-2.png)
+## How the Measures Relate
 
-## Correlation Heatmap
+![Correlation between each measure and diabetes (bottom row). Glucose (0.49) and BMI (0.31) have the strongest links.](../images/diabetes-3.png)
 
-![Correlation matrix of all features with outcome. Glucose and BMI show the strongest relationships with diabetes.](../images/diabetes-3.png)
+![Number of people with and without diabetes by BMI group, age group and number of pregnancies.](../images/diabetes-4.png)
 
-## Outcome by BMI, Age, and Pregnancy Risk
-
-![Grouped analysis of diabetes outcome by BMI category, age group, and pregnancy risk. Obesity and higher pregnancy counts correlate with greater diabetes prevalence.](../images/diabetes-4.png)
-
-## Model Performance Comparison
-
-![Comparison of Logistic Regression vs Neural Network models. Logistic Regression provides balanced performance, while Neural Network struggles with recall and F1-score.](../images/diabetes-5.png)
-
-## Logistic Regression Feature Importance
-
-![Feature importance from logistic regression coefficients. Diabetes Pedigree Function and BMI emerge as top predictors.](../images/diabetes-6.png)
-
-## Neural Network Feature Importance
-
-![Neural network feature importance analysis. BMI, pregnancies, and glucose are the dominant drivers of prediction.](../images/diabetes-7.png)
-
-## Repo / Live
-- Code: <https://github.com/ManuelBagasina/DiabetesML>
+## Code
+<https://github.com/ManuelBagasina/DiabetesML>
